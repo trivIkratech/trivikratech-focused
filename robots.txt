@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trivikratech.com/sitemap.xml
+
+# Trivikra Tech - IT Services & Digital Growth Agency

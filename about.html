@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Trivikra Tech</title>
+  <meta name="description" content="Learn about Trivikra Tech – our mission, vision, values, team and approach to building digital solutions that accelerate business growth.">
+  <meta property="og:title" content="About Us | Trivikra Tech">
+  <meta property="og:description" content="Learn about Trivikra Tech – our mission, vision, values, team and approach to building digital solutions that accelerate business growth.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trivikratech.com/about.html">
+  <link rel="canonical" href="https://trivikratech.com/about.html">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+  .back-to-top{position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--color-primary);color:#fff;font-size:1.2rem;opacity:0;visibility:hidden;transition:all .3s ease;z-index:999;box-shadow:var(--shadow-md)}
+  .back-to-top.visible{opacity:1;visibility:visible}
+  .back-to-top:hover{background:var(--color-secondary);transform:translateY(-3px);color:#fff}
+  .testimonial-slide{display:none}
+  .testimonial-slide.active{display:block}
+  .testimonial-dots{display:flex;justify-content:center;gap:.5rem;margin-top:1.5rem}
+  .testimonial-dot{width:10px;height:10px;border-radius:50%;border:none;background:var(--color-border);cursor:pointer;transition:all .3s}
+  .testimonial-dot.active{background:var(--color-primary);transform:scale(1.2)}
+</style>
+</head>
+<body>
+
+  <!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-tt fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="bi bi-list"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+          <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+            <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2"></i>Development</a></li>
+            <li><a class="dropdown-item" href="marketing.html"><i class="bi bi-graph-up-arrow me-2"></i>Marketing</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
+    </div>
+  </div>
+</nav>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero hero-has-bg" style="background-image: url('assets/images/About-hero.jpg');">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+      </div>
+      <div class="container position-relative">
+        <nav aria-label="breadcrumb" class="reveal-up">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">About Us</li>
+          </ol>
+        </nav>
+        <h1 class="reveal-up stagger-1">About Trivikra Tech</h1>
+        <p class="reveal-up stagger-2">Building digital solutions that make a real difference for businesses.</p>
+      </div>
+    </section>
+
+    <!-- Company Introduction -->
+    <section class="section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal-up">
+            <span class="section-label">Who We Are</span>
+            <h2 class="section-title">We Build Digital Products &amp; Growth Strategies</h2>
+            <p class="text-muted mb-3">
+              Trivikra Tech is a digital engineering and performance marketing company built to help ambitious businesses establish a strong online foundation and scale with confidence. By combining thoughtful software development with data-backed marketing, we turn complex business goals into measurable digital outcomes.
+            </p>
+            <p class="text-muted mb-3">
+              Whether a growing brand needs a high-converting website, a custom SaaS platform, a mobile application, or targeted acquisition campaigns, we approach every engagement as a unified system. Technology and marketing work best when they are aligned from day one—built for speed, usability, and long-term adaptability.
+            </p>
+            <p class="text-muted mb-0">
+              We partner closely with founders, product leaders, and marketing teams to deliver reliable solutions without unnecessary complexity—focusing on clean execution, clear communication, and outcomes that move your business forward.
+            </p>
+          </div>
+          <div class="col-lg-6 reveal-up stagger-2">
+            <div class="img-placeholder flex-column gap-2 p-5 text-center" style="min-height: 380px; border: 1px solid var(--color-border);">
+              <i class="bi bi-building fs-1" style="color: var(--color-primary);"></i>
+              <span class="fw-semibold" style="color: var(--color-primary);">Company Visual</span>
+              <span class="small">Trivikra Tech Studio &amp; Strategy Showcase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Our Purpose</span>
+          <h2 class="section-title">Mission &amp; Vision</h2>
+          <p class="section-subtitle">Guided by a clear purpose and a long-term commitment to helping businesses thrive in a connected world.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6 reveal-up stagger-1">
+            <div class="premium-card h-100 card-shine">
+              <div class="icon-box mb-4">
+                <i class="bi bi-bullseye"></i>
+              </div>
+              <h3 class="h4 mb-3">Our Mission</h3>
+              <p class="text-muted mb-0">
+                To deliver innovative, high-quality digital solutions that help businesses grow, operate efficiently and reach their full potential.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal-up stagger-2">
+            <div class="premium-card h-100 card-shine">
+              <div class="icon-box icon-box--accent mb-4">
+                <i class="bi bi-eye"></i>
+              </div>
+              <h3 class="h4 mb-3">Our Vision</h3>
+              <p class="text-muted mb-0">
+                To become a trusted technology partner for businesses worldwide, known for quality, innovation and meaningful impact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">What Guides Us</span>
+          <h2 class="section-title">Our Core Values</h2>
+          <p class="section-subtitle">The principles that shape how we design, engineer, collaborate, and measure every project we take on.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal-up stagger-1">
+            <div class="premium-card h-100 icon-spin-hover">
+              <div class="icon-box mb-3">
+                <i class="bi bi-lightbulb"></i>
+              </div>
+              <h4 class="mb-2">Innovation</h4>
+              <p class="text-muted small mb-0">
+                We stay ahead of evolving frameworks, tools, and marketing channels to bring practical, forward-looking ideas that give our clients a lasting edge.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal-up stagger-2">
+            <div class="premium-card h-100 icon-spin-hover">
+              <div class="icon-box icon-box--accent mb-3">
+                <i class="bi bi-patch-check"></i>
+              </div>
+              <h4 class="mb-2">Quality</h4>
+              <p class="text-muted small mb-0">
+                From clean, maintainable code to pixel-accurate interfaces and thoroughly vetted campaigns, we hold every deliverable to high engineering and creative standards.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal-up stagger-3">
+            <div class="premium-card h-100 icon-spin-hover">
+              <div class="icon-box mb-3">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4 class="mb-2">Integrity</h4>
+              <p class="text-muted small mb-0">
+                We believe in transparent timelines, honest recommendations, and clear reporting—earning trust through accountability at every stage.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal-up stagger-4">
+            <div class="premium-card h-100 icon-spin-hover">
+              <div class="icon-box icon-box--accent mb-3">
+                <i class="bi bi-people"></i>
+              </div>
+              <h4 class="mb-2">Collaboration</h4>
+              <p class="text-muted small mb-0">
+                The strongest outcomes happen when we work alongside your team—sharing context openly, listening closely, and solving challenges together.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal-up stagger-5">
+            <div class="premium-card h-100 icon-spin-hover">
+              <div class="icon-box mb-3">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h4 class="mb-2">Growth Mindset</h4>
+              <p class="text-muted small mb-0">
+                We treat every launch as a starting point, continuously learning from user behaviour and performance data to refine and scale results.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal-up stagger-6">
+            <div class="premium-card h-100 icon-spin-hover">
+              <div class="icon-box icon-box--accent mb-3">
+                <i class="bi bi-trophy"></i>
+              </div>
+              <h4 class="mb-2">Client Success</h4>
+              <p class="text-muted small mb-0">
+                We measure our own work by the tangible value it creates for your business—stronger conversions, smoother operations, and sustainable growth.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Makes Us Different -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Why Trivikra Tech</span>
+          <h2 class="section-title">What Makes Us Different</h2>
+          <p class="section-subtitle">Combining product engineering and growth strategy under one roof so every decision serves the bigger picture.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6 reveal-up stagger-1">
+            <div class="benefit-card h-100">
+              <div class="benefit-num">01</div>
+              <div>
+                <h4>Strategy First</h4>
+                <p class="mb-0">
+                  Before writing a single line of code or launching an ad campaign, we align on your audience, positioning, and commercial priorities so every effort has clear direction.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal-up stagger-2">
+            <div class="benefit-card h-100">
+              <div class="benefit-num">02</div>
+              <div>
+                <h4>Design Thinking</h4>
+                <p class="mb-0">
+                  We craft intuitive, human-centred experiences that simplify complex workflows, build brand credibility, and guide visitors smoothly toward action.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal-up stagger-3">
+            <div class="benefit-card h-100">
+              <div class="benefit-num">03</div>
+              <div>
+                <h4>Technical Excellence</h4>
+                <p class="mb-0">
+                  Our builds prioritise performance, accessibility, security, and scalable architecture—ensuring your digital products remain fast and dependable as you grow.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal-up stagger-4">
+            <div class="benefit-card h-100">
+              <div class="benefit-num">04</div>
+              <div>
+                <h4>Results Focused</h4>
+                <p class="mb-0">
+                  Vanity metrics do not build businesses. We focus on qualified leads, user engagement, operational efficiency, and measurable return on investment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section (Hidden until team profiles are ready) -->
+    <section class="section d-none" hidden>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Leadership &amp; Specialists</span>
+          <h2 class="section-title">Our Team</h2>
+          <p class="section-subtitle">A multidisciplinary group of builders, designers, and growth strategists dedicated to your success.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 reveal-up stagger-1">
+            <div class="team-card h-100">
+              <div class="team-card-avatar">TM</div>
+              <h4>Team Member</h4>
+              <p class="mb-0">Founder</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 reveal-up stagger-2">
+            <div class="team-card h-100">
+              <div class="team-card-avatar">TM</div>
+              <h4>Team Member</h4>
+              <p class="mb-0">Lead Developer</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 reveal-up stagger-3">
+            <div class="team-card h-100">
+              <div class="team-card-avatar">TM</div>
+              <h4>Team Member</h4>
+              <p class="mb-0">Marketing Lead</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 reveal-up stagger-4">
+            <div class="team-card h-100">
+              <div class="team-card-avatar">TM</div>
+              <h4>Team Member</h4>
+              <p class="mb-0">Creative Director</p>
+            </div>
+          </div>
+        </div>
+        <p class="text-center text-muted small mt-4 mb-0 reveal-up">
+          <i class="bi bi-info-circle me-1"></i>Actual team profiles will be added soon.
+        </p>
+      </div>
+    </section>
+
+    <!-- Working Approach -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">How We Work</span>
+          <h2 class="section-title">Our Working Approach</h2>
+          <p class="section-subtitle">A structured 6-step process designed to keep projects transparent, predictable, and focused on real business impact.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="premium-card h-100">
+              <div class="process-step mb-0">
+                <div class="process-step-num">01</div>
+                <div class="process-step-content">
+                  <h4>Discovery</h4>
+                  <p class="mb-0">We understand your business model, audience, competitors, and objectives to define clear project goals.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="premium-card h-100">
+              <div class="process-step mb-0">
+                <div class="process-step-num">02</div>
+                <div class="process-step-content">
+                  <h4>Strategy</h4>
+                  <p class="mb-0">We map out the technical architecture, user journeys, and marketing roadmap with defined milestones.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="premium-card h-100">
+              <div class="process-step mb-0">
+                <div class="process-step-num">03</div>
+                <div class="process-step-content">
+                  <h4>Design</h4>
+                  <p class="mb-0">We craft wireframes, visual systems, and interactive prototypes aligned with your brand identity.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="premium-card h-100">
+              <div class="process-step mb-0">
+                <div class="process-step-num">04</div>
+                <div class="process-step-content">
+                  <h4>Development</h4>
+                  <p class="mb-0">Our engineers build fast, responsive, and scalable products while configuring analytics and tracking.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="premium-card h-100">
+              <div class="process-step mb-0">
+                <div class="process-step-num">05</div>
+                <div class="process-step-content">
+                  <h4>Testing &amp; Launch</h4>
+                  <p class="mb-0">We rigorously test across devices, browsers, and workflows before executing a smooth deployment.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="premium-card h-100">
+              <div class="process-step mb-0">
+                <div class="process-step-num">06</div>
+                <div class="process-step-content">
+                  <h4>Growth &amp; Support</h4>
+                  <p class="mb-0">Post-launch, we monitor performance, run optimisation campaigns, and support ongoing product evolution.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section text-center">
+      <div class="container position-relative">
+        <div class="reveal-up">
+          <h2>Let's Work Together</h2>
+          <p>Ready to build a digital product or scale your online presence? Let's discuss how Trivikra Tech can help bring your vision to life.</p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn-accent">
+              Start a Project <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="services.html" class="btn-glass">
+              Explore Services <i class="bi bi-grid"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-brand"><a href="index.html" aria-label="Trivikra Tech Home"><img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo"></a></div>
+        <p class="footer-desc">From powerful digital products to performance-driven marketing, we help businesses build, scale and grow in the digital world.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Development</h5>
+        <ul class="footer-links">
+          <li><a href="development.html">Web Development</a></li>
+          <li><a href="development.html">E-commerce</a></li>
+          <li><a href="development.html">Web Applications</a></li>
+          <li><a href="development.html">SaaS Development</a></li>
+          <li><a href="development.html">Mobile Apps</a></li>
+          <li><a href="development.html">UI/UX Design</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Marketing</h5>
+        <ul class="footer-links">
+          <li><a href="marketing.html">Digital Marketing</a></li>
+          <li><a href="marketing.html">Social Media</a></li>
+          <li><a href="marketing.html">SEO Services</a></li>
+          <li><a href="marketing.html">Google Ads</a></li>
+          <li><a href="marketing.html">Lead Generation</a></li>
+          <li><a href="marketing.html">Branding</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Contact</h5>
+        <ul class="footer-links">
+          <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2"></i>info.sales@trivikratech.com</a></li>
+          <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2"></i>+91 92702 30778</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Trivikra Tech. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Back to Top -->
+<a href="#" class="back-to-top" aria-label="Back to top">
+  <i class="bi bi-arrow-up"></i>
+</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>

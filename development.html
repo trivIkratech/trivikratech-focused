@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Development Services | Trivikra Tech</title>
+  <meta name="description" content="Custom web development, e-commerce, SaaS, mobile apps and UI/UX design services by Trivikra Tech.">
+  <meta property="og:title" content="Development Services | Trivikra Tech">
+  <meta property="og:description" content="Custom web development, e-commerce, SaaS, mobile apps and UI/UX design services by Trivikra Tech.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trivikratech.com/development.html">
+  <link rel="canonical" href="https://trivikratech.com/development.html">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+  .back-to-top{position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--color-primary);color:#fff;font-size:1.2rem;opacity:0;visibility:hidden;transition:all .3s ease;z-index:999;box-shadow:var(--shadow-md)}
+  .back-to-top.visible{opacity:1;visibility:visible}
+  .back-to-top:hover{background:var(--color-secondary);transform:translateY(-3px);color:#fff}
+  .testimonial-slide{display:none}
+  .testimonial-slide.active{display:block}
+  .testimonial-dots{display:flex;justify-content:center;gap:.5rem;margin-top:1.5rem}
+  .testimonial-dot{width:10px;height:10px;border-radius:50%;border:none;background:var(--color-border);cursor:pointer;transition:all .3s}
+  .testimonial-dot.active{background:var(--color-primary);transform:scale(1.2)}
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-tt fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2"></i>Development</a></li>
+              <li><a class="dropdown-item" href="marketing.html"><i class="bi bi-graph-up-arrow me-2"></i>Marketing</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero hero-has-bg" style="background-image: url('assets/images/Services-hero.jpg');">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
+    </div>
+    <div class="container">
+      <nav aria-label="breadcrumb" class="reveal-up">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Development</li>
+        </ol>
+      </nav>
+      <h1 class="reveal-up stagger-1">Development Services</h1>
+      <p class="reveal-up stagger-2">We design and develop digital products that help businesses operate smarter and scale faster.</p>
+    </div>
+  </section>
+
+  <!-- Development Overview -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal-up">
+          <span class="section-label">Engineering Excellence</span>
+          <h2 class="section-title">Software Built for Speed, Reliability &amp; Long-Term Growth</h2>
+          <p class="text-muted mb-3">
+            Off-the-shelf templates rarely keep pace with an ambitious business. At Trivikra Tech, our engineering team combines thoughtful product design with clean, modular code to build websites, web applications, mobile apps, and internal platforms tailored to how your business actually works.
+          </p>
+          <p class="text-muted mb-4">
+            Every build is engineered with responsive layouts, Core Web Vitals optimization, hardened security practices, and clean API integrations—giving your team a dependable foundation that scales smoothly as traffic, users, and workflows expand.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="contact.html" class="btn-primary-custom">
+              Discuss Your Project <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="#dev-services" class="btn-outline-custom">
+              Explore Capabilities
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-sm-6 reveal-up stagger-1">
+              <div class="premium-card h-100">
+                <div class="icon-box mb-3">
+                  <i class="bi bi-lightning-charge"></i>
+                </div>
+                <h4>Performance First</h4>
+                <p class="text-muted small mb-0">Lean assets, semantic markup, and edge-ready caching engineered for fast page loads and smooth interactions.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 reveal-up stagger-2">
+              <div class="premium-card h-100">
+                <div class="icon-box icon-box--accent mb-3">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <h4>Secure by Design</h4>
+                <p class="text-muted small mb-0">Role-based access controls, encrypted transport, input validation, and regular dependency hygiene built in from day one.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 reveal-up stagger-3">
+              <div class="premium-card h-100">
+                <div class="icon-box icon-box--accent mb-3">
+                  <i class="bi bi-layers"></i>
+                </div>
+                <h4>Scalable Architecture</h4>
+                <p class="text-muted small mb-0">Modular codebases and clean REST or GraphQL APIs that evolve effortlessly as new features and integrations are added.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 reveal-up stagger-4">
+              <div class="premium-card h-100">
+                <div class="icon-box mb-3">
+                  <i class="bi bi-headset"></i>
+                </div>
+                <h4>Transparent Delivery</h4>
+                <p class="text-muted small mb-0">Clear sprint milestones, staging previews, thorough documentation, and reliable post-launch engineering support.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Engineering Metrics -->
+      <div class="trust-metrics reveal-up">
+        <div class="trust-metric">
+          <h3 data-count="9" data-suffix="+">9+</h3>
+          <p>Specialized Development Disciplines</p>
+        </div>
+        <div class="trust-metric">
+          <h3 data-count="99" data-suffix="%">99%</h3>
+          <p>Uptime &amp; Stability Focus</p>
+        </div>
+        <div class="trust-metric">
+          <h3 data-count="100" data-suffix="%">100%</h3>
+          <p>Custom Code &amp; IP Ownership</p>
+        </div>
+        <div class="trust-metric">
+          <h3 data-count="6" data-suffix=" Steps">6 Steps</h3>
+          <p>Structured QA-Driven Delivery</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Detail Cards -->
+  <section id="dev-services" class="section section--alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What We Build</span>
+        <h2 class="section-title">End-to-End Development Services</h2>
+        <p class="section-subtitle">
+          From high-converting brand websites to multi-tenant SaaS platforms and enterprise workflows, choose the technical capabilities your roadmap demands.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Business Website Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-1">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box">
+              <i class="bi bi-globe"></i>
+            </div>
+            <h4>Business Website Development</h4>
+            <p>Modern, responsive websites engineered to establish credibility, rank cleanly in search engines, and turn visitors into qualified enquiries.</p>
+            <ul>
+              <li>Mobile-first responsive layouts across all viewports</li>
+              <li>Technical SEO structure and schema readiness</li>
+              <li>Fast loading speeds and Core Web Vitals tuning</li>
+              <li>CRM, analytics, and lead-capture integrations</li>
+              <li>Clean, maintainable codebase with easy updates</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. E-commerce Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-2">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box icon-box--accent">
+              <i class="bi bi-cart3"></i>
+            </div>
+            <h4>E-commerce Development</h4>
+            <p>Conversion-focused online stores built to handle rich product catalogs, streamlined checkouts, and automated order operations.</p>
+            <ul>
+              <li>Custom storefront UI with intuitive product filtering</li>
+              <li>Secure payment gateway and multi-currency checkout</li>
+              <li>Inventory, shipping, and tax rule automation</li>
+              <li>Customer accounts, wishlists, and order tracking</li>
+              <li>Performance optimization for high-traffic sales events</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. WordPress Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-3">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box">
+              <i class="bi bi-wordpress"></i>
+            </div>
+            <h4>WordPress Development</h4>
+            <p>Flexible, content-rich WordPress sites powered by custom themes and lean blocks so your marketing team can publish without developer bottlenecks.</p>
+            <ul>
+              <li>Bespoke theme and Gutenberg block development</li>
+              <li>Custom post types, ACF workflows, and WooCommerce</li>
+              <li>Minimal plugin bloat for fast, secure execution</li>
+              <li>Hardened security, backups, and staging setups</li>
+              <li>Seamless third-party marketing and form integrations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4. Landing Page Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-1">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box icon-box--accent">
+              <i class="bi bi-bullseye"></i>
+            </div>
+            <h4>Landing Page Development</h4>
+            <p>Purpose-built campaign pages engineered for paid ads, product launches, and lead generation with crisp messaging hierarchy and minimal friction.</p>
+            <ul>
+              <li>Conversion-oriented layout and visual hierarchy</li>
+              <li>Sub-second load times to maximize ad quality scores</li>
+              <li>Custom lead forms with validation and CRM webhooks</li>
+              <li>A/B-test-ready sections and event tracking pixels</li>
+              <li>Cross-browser, mobile-thumb-friendly interactions</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5. Web Application Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-2">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box">
+              <i class="bi bi-window-desktop"></i>
+            </div>
+            <h4>Web Application Development</h4>
+            <p>Interactive browser-based applications, customer portals, and data-driven dashboards tailored to complex business logic and daily team use.</p>
+            <ul>
+              <li>Component-driven frontend architecture</li>
+              <li>Secure REST and GraphQL backend APIs</li>
+              <li>Role-based authentication and audit-ready permissions</li>
+              <li>Real-time notifications, reporting, and data exports</li>
+              <li>Automated testing and CI/CD deployment pipelines</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6. SaaS Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-3">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box icon-box--accent">
+              <i class="bi bi-cloud"></i>
+            </div>
+            <h4>SaaS Development</h4>
+            <p>From lean MVPs to full-scale multi-tenant software products, we architect cloud platforms built for recurring subscriptions and rapid iteration.</p>
+            <ul>
+              <li>Multi-tenant database and workspace isolation</li>
+              <li>Subscription billing, metering, and plan management</li>
+              <li>User onboarding flows and admin control panels</li>
+              <li>Cloud-native scaling, logging, and health monitoring</li>
+              <li>Public APIs and webhook ecosystems for customers</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 7. ERP & CRM Systems -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-1">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box">
+              <i class="bi bi-diagram-3"></i>
+            </div>
+            <h4>ERP &amp; CRM Systems</h4>
+            <p>Custom internal operations platforms that unify sales pipelines, inventory, billing, and team approvals into one reliable source of truth.</p>
+            <ul>
+              <li>Tailored lead, deal, and client lifecycle workflows</li>
+              <li>Inventory, procurement, and invoicing modules</li>
+              <li>Department-level permissions and approval chains</li>
+              <li>Automated PDF reports and executive KPI dashboards</li>
+              <li>Integration with existing accounting and email tools</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 8. Mobile App Development -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-2">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box icon-box--accent">
+              <i class="bi bi-phone"></i>
+            </div>
+            <h4>Mobile App Development</h4>
+            <p>Smooth iOS and Android applications designed for everyday usability, offline resilience, and seamless synchronization with your web backend.</p>
+            <ul>
+              <li>Cross-platform and native iOS/Android engineering</li>
+              <li>Push notifications, deep linking, and biometric auth</li>
+              <li>Offline data caching and reliable background sync</li>
+              <li>Secure API integration with existing web systems</li>
+              <li>App Store and Google Play Store release management</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 9. UI/UX Design -->
+        <div class="col-lg-4 col-md-6 reveal-up stagger-3">
+          <div class="service-detail-card h-100 icon-spin-hover card-shine">
+            <div class="icon-box">
+              <i class="bi bi-palette"></i>
+            </div>
+            <h4>UI/UX Design</h4>
+            <p>User-centered product interfaces and reusable design systems that reduce friction, clarify complex workflows, and elevate brand trust.</p>
+            <ul>
+              <li>User research, information architecture, and user flows</li>
+              <li>Interactive wireframes and clickable Figma prototypes</li>
+              <li>Scalable design systems and component libraries</li>
+              <li>WCAG-conscious contrast and accessibility standards</li>
+              <li>Developer-ready specs for pixel-accurate handoff</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Development Process -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">How We Build</span>
+        <h2 class="section-title">Our 6-Step Development Process</h2>
+        <p class="section-subtitle">
+          A disciplined engineering workflow designed to eliminate surprises, protect timelines, and ship dependable software.
+        </p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="process-step-num">01</div>
+          <div class="process-step-content">
+            <h4>Requirement Analysis</h4>
+            <p>We map your business goals, user personas, technical constraints, and integration points into a clear, prioritized project scope.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step-num">02</div>
+          <div class="process-step-content">
+            <h4>Architecture Planning</h4>
+            <p>Our engineers select the right technology stack, database schema, API contracts, and cloud topology for performance and future growth.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step-num">03</div>
+          <div class="process-step-content">
+            <h4>UI/UX Design</h4>
+            <p>We craft wireframes, visual systems, and interactive prototypes so you can validate every screen and user flow before coding begins.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step-num">04</div>
+          <div class="process-step-content">
+            <h4>Development &amp; Coding</h4>
+            <p>Frontend, backend, and database layers are built in structured sprints with clean version control and regular staging previews.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step-num">05</div>
+          <div class="process-step-content">
+            <h4>Testing &amp; QA</h4>
+            <p>Every feature undergoes cross-device responsiveness checks, functional testing, security hardening, and speed optimization prior to release.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step-num">06</div>
+          <div class="process-step-content">
+            <h4>Launch &amp; Support</h4>
+            <p>We manage zero-downtime deployment, monitoring setup, team training, and ongoing maintenance as your product evolves.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Portfolio Showcase</span>
+        <h2 class="section-title">Featured Development Projects</h2>
+        <p class="section-subtitle">
+          Explore live websites and digital platforms we have designed and developed for businesses across industries.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6 reveal-up stagger-1">
+          <div class="project-card h-100">
+            <div class="project-browser-preview">
+              <div class="project-browser-frame">
+                <div class="project-browser-bar">
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-url">real-estate-eta-beryl.vercel.app</span>
+                </div>
+                <div class="project-browser-body">
+                  <img src="assets/images/Real-estate.webp" alt="Real Estate Showcase Website Preview" class="project-browser-img" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-category">Web Development &bull; Real Estate</div>
+              <h4>Real Estate Showcase Website</h4>
+              <p>A modern, responsive real estate platform featuring clean property showcases, intuitive navigation, and lead-focused enquiry flows.</p>
+              <a href="https://real-estate-eta-beryl.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-link-custom">
+                View Live Project <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 reveal-up stagger-2">
+          <div class="project-card h-100">
+            <div class="project-browser-preview">
+              <div class="project-browser-frame">
+                <div class="project-browser-bar">
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-url">kulthesurarnkar.vercel.app</span>
+                </div>
+                <div class="project-browser-body">
+                  <img src="assets/images/Kulthe-website.webp" alt="Kulthe Suvarnkar Website Preview" class="project-browser-img" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-category">Web Development &bull; Retail &amp; Jewellery</div>
+              <h4>Kulthe Suvarnkar</h4>
+              <p>An elegant jewellery brand website crafted with refined visual hierarchy, collection highlights, and mobile-first user experience.</p>
+              <a href="https://kulthesurarnkar.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-link-custom">
+                View Live Project <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 reveal-up stagger-3">
+          <div class="project-card h-100">
+            <div class="project-browser-preview">
+              <div class="project-browser-frame">
+                <div class="project-browser-bar">
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-dot"></span>
+                  <span class="project-browser-url">business-website-3-gamma.vercel.app</span>
+                </div>
+                <div class="project-browser-body">
+                  <img src="assets/images/prime-space.webp" alt="Prime Space Business Website Preview" class="project-browser-img" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-category">Web Development &bull; Business Website</div>
+              <h4>Prime Space</h4>
+              <p>A conversion-focused business website built to present services clearly, strengthen brand credibility, and drive client enquiries.</p>
+              <a href="https://business-website-3-gamma.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-link-custom">
+                View Live Project <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Common Questions</span>
+        <h2 class="section-title">Development Services FAQs</h2>
+        <p class="section-subtitle">
+          Practical answers on timelines, technology choices, code ownership, and post-launch support before you start your build.
+        </p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9 reveal-up stagger-1">
+          <div class="accordion faq-accordion" id="devFaqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
+                  How long does it take to build a custom website or web application?
+                </button>
+              </h2>
+              <div id="faqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="faqHeadingOne" data-bs-parent="#devFaqAccordion">
+                <div class="accordion-body">
+                  Timelines depend on scope and complexity. A focused landing page typically takes 1 to 2 weeks, a custom business or WordPress website takes 3 to 5 weeks, an e-commerce store takes 4 to 8 weeks, and a custom web application or SaaS MVP generally spans 8 to 14 weeks. We provide a milestone-by-milestone schedule after requirement analysis.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                  Do we receive full ownership of the source code and design assets?
+                </button>
+              </h2>
+              <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#devFaqAccordion">
+                <div class="accordion-body">
+                  Yes. Once the project milestones are completed, you retain 100% ownership of your custom source code, repositories, database schemas, and UI/UX design files. We never lock clients into proprietary hosting or closed codebases.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                  How do you decide between WordPress, custom web code, or a SaaS stack?
+                </button>
+              </h2>
+              <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#devFaqAccordion">
+                <div class="accordion-body">
+                  We recommend technology based on how your team will operate the product. If your priority is frequent content publishing by marketing staff, custom WordPress works exceptionally well. If you need bespoke workflows, multi-user permissions, high concurrency, or subscription logic, we architect a dedicated web application or SaaS stack.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingFour">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                  Can you integrate our website or ERP/CRM with existing third-party tools?
+                </button>
+              </h2>
+              <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#devFaqAccordion">
+                <div class="accordion-body">
+                  Yes. We regularly build API and webhook integrations connecting payment gateways, accounting platforms, shipping providers, email automation tools, analytics suites, and existing internal databases so data flows without manual re-entry.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingFive">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFive" aria-expanded="false" aria-controls="faqCollapseFive">
+                  How do you ensure websites and apps perform well on mobile and search engines?
+                </button>
+              </h2>
+              <div id="faqCollapseFive" class="accordion-collapse collapse" aria-labelledby="faqHeadingFive" data-bs-parent="#devFaqAccordion">
+                <div class="accordion-body">
+                  Every interface is built mobile-first and tested across multiple screen sizes and browsers. We write semantic HTML, optimize images and scripts for Core Web Vitals, configure clean URL and metadata structures, and follow accessibility best practices from the start.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingSix">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseSix" aria-expanded="false" aria-controls="faqCollapseSix">
+                  What kind of maintenance and support do you offer after launch?
+                </button>
+              </h2>
+              <div id="faqCollapseSix" class="accordion-collapse collapse" aria-labelledby="faqHeadingSix" data-bs-parent="#devFaqAccordion">
+                <div class="accordion-body">
+                  Every launch includes a post-release warranty window for bug fixes and stabilization. Beyond launch, we offer flexible ongoing support retainers covering security updates, uptime monitoring, performance tuning, and iterative feature enhancements as your business grows.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section animated-gradient">
+    <div class="container text-center position-relative" style="z-index: 1;">
+      <span class="section-label text-white justify-content-center reveal-up">Start Building</span>
+      <h2 class="reveal-up stagger-1">Ready to Build Your Digital Product?</h2>
+      <p class="reveal-up stagger-2">
+        Share your requirements with our engineering team and receive a tailored technical roadmap, timeline, and project estimate.
+      </p>
+      <div class="cta-buttons reveal-up stagger-3">
+        <a href="contact.html" class="btn-accent">
+          Get a Free Quote <i class="bi bi-arrow-right"></i>
+        </a>
+        <a href="marketing.html" class="btn-glass">
+          Explore Marketing Services <i class="bi bi-graph-up-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-brand"><a href="index.html" aria-label="Trivikra Tech Home"><img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo"></a></div>
+          <p class="footer-desc">From powerful digital products to performance-driven marketing, we help businesses build, scale and grow in the digital world.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Development</h5>
+          <ul class="footer-links">
+            <li><a href="development.html">Web Development</a></li>
+            <li><a href="development.html">E-commerce</a></li>
+            <li><a href="development.html">Web Applications</a></li>
+            <li><a href="development.html">SaaS Development</a></li>
+            <li><a href="development.html">Mobile Apps</a></li>
+            <li><a href="development.html">UI/UX Design</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Marketing</h5>
+          <ul class="footer-links">
+            <li><a href="marketing.html">Digital Marketing</a></li>
+            <li><a href="marketing.html">Social Media</a></li>
+            <li><a href="marketing.html">SEO Services</a></li>
+            <li><a href="marketing.html">Google Ads</a></li>
+            <li><a href="marketing.html">Lead Generation</a></li>
+            <li><a href="marketing.html">Branding</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2"></i>info.sales@trivikratech.com</a></li>
+            <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2"></i>+91 92702 30778</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Trivikra Tech. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>
