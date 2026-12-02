@@ -394,71 +394,85 @@
 </section>
 
 <!-- Marketing Packages -->
-<section class="section section--alt" id="packages">
+<section class="section section--alt is-no-website" id="packages">
   <div class="container">
     <div class="section-header reveal-up">
       <span class="section-label">Flexible Plans</span>
-      <h2 class="section-title">Marketing Plans Built for Every Growth Stage</h2>
-      <p class="section-subtitle">Choose a structured monthly plan or compare every deliverable across website development, social media, SEO, and paid advertising.</p>
+      <h2 class="section-title" data-with-website="Website Development + Digital Marketing Packages" data-no-website="Digital Marketing Packages">Digital Marketing Packages</h2>
+      <p class="section-subtitle" data-with-website="Choose a combined website development and monthly marketing package, or compare every deliverable across our four growth tiers." data-no-website="Already have a website? Choose a monthly digital marketing package with zero one-time website setup fee.">Already have a website? Choose a monthly digital marketing package with zero one-time website setup fee.</p>
+    </div>
+
+    <div class="packages-toolbar reveal-up">
+      <div class="packages-checkbox-wrap">
+        <label class="packages-checkbox-label" for="noWebsiteCheck">
+          <input type="checkbox" class="packages-checkbox" id="noWebsiteCheck">
+          <span>Don't have a website? <span class="packages-checkbox-hint">(Include Website Development)</span></span>
+        </label>
+      </div>
     </div>
 
     <div class="row g-4 align-items-stretch">
-      <!-- Plan 1: Digital Presence -->
+      <!-- Plan 1: Online Presence -->
       <div class="col-xl-3 col-md-6 reveal-up stagger-1">
         <div class="package-card h-100 d-flex flex-column">
-          <h4>Digital Presence</h4>
+          <h4>Online Presence</h4>
           <div class="package-price">₹9,999<span>/month</span></div>
-          <p class="package-desc">Essential website, social media &amp; basic SEO foundation.</p>
+          <div class="package-setup-fee" data-with-website="+ ₹15,000 One-Time Website Fee" data-no-website="Marketing Only • No Website Fee">Marketing Only • No Website Fee</div>
+          <p class="package-desc" data-with-website="Essential business website, social media &amp; basic local SEO foundation." data-no-website="Essential social media, basic local SEO &amp; monthly reporting.">Essential social media, basic local SEO &amp; monthly reporting.</p>
           <ul class="package-features">
-            <li><i class="bi bi-check-circle-fill"></i><span>Basic Business Website (Up to 3 pages)</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>2 Social Media Platforms</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>8 Static/Carousel Posts &amp; 4 Stories</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>Basic Website SEO &amp; Google Business Profile</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>WhatsApp Integration &amp; Monthly Reporting</span></li>
+            <li data-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Business Website (Up to 5 pages)</span></li>
+            <li data-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Responsive, Contact Forms &amp; WhatsApp</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>2 Platforms (8 Posts, 4 Stories)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Basic On-Page, Local SEO &amp; GBP</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Content Planning &amp; Monthly Report</span></li>
+            <li data-no-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Dedicated Social &amp; Local Presence Setup</span></li>
           </ul>
           <a href="contact.html" class="btn-outline-custom justify-content-center mt-auto">
             <span>Get Started</span>
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
 
-      <!-- Plan 2: Digital Growth (Featured) -->
+      <!-- Plan 2: Online Growth (Featured) -->
       <div class="col-xl-3 col-md-6 reveal-up stagger-2">
         <div class="package-card package-card--featured h-100 d-flex flex-column">
-          <h4>Digital Growth</h4>
+          <h4>Online Growth</h4>
           <div class="package-price">₹19,999<span>/month</span></div>
-          <p class="package-desc">Custom website, active social growth &amp; local SEO.</p>
+          <div class="package-setup-fee" data-with-website="+ ₹25,000 One-Time Website Fee" data-no-website="Marketing Only • No Website Fee">Marketing Only • No Website Fee</div>
+          <p class="package-desc" data-with-website="Multi-page website, active social growth &amp; advanced local SEO." data-no-website="Active social media growth, keyword research &amp; advanced local SEO.">Active social media growth, keyword research &amp; advanced local SEO.</p>
           <ul class="package-features">
-            <li><i class="bi bi-check-circle-fill"></i><span>Custom UI Business Website (Up to 5 pages)</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>2–3 Social Platforms (12 Posts, 4 Reels, 8 Stories)</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>10 Keywords Research &amp; 5-Page On-Page SEO</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>Local SEO &amp; Advanced Google Business Profile</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>SEO + Social Analytics &amp; Monthly Reporting</span></li>
+            <li data-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Multi-Page Website (Up to 8 pages)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>2–3 Platforms (12 Posts, 4 Reels, 8 Stories)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>SEO &amp; Keyword Research Included</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Advanced On-Page, Local SEO &amp; GBP</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Content Planning &amp; Monthly Report</span></li>
           </ul>
           <a href="contact.html" class="btn-primary-custom justify-content-center mt-auto">
             <span>Get Started</span>
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
 
-      <!-- Plan 3: Performance Marketing -->
+      <!-- Plan 3: Performance Launch -->
       <div class="col-xl-3 col-md-6 reveal-up stagger-3">
         <div class="package-card h-100 d-flex flex-column">
-          <h4>Performance Marketing</h4>
+          <h4>Performance Launch</h4>
           <div class="package-price">₹24,999<span>/month</span></div>
-          <p class="package-desc">High-converting landing page &amp; paid lead generation.</p>
+          <div class="package-setup-fee" data-with-website="+ ₹30,000 One-Time Website Fee" data-no-website="Marketing Only • No Website Fee">Marketing Only • No Website Fee</div>
+          <p class="package-desc" data-with-website="Lead generation website, conversion landing page &amp; paid ads." data-no-website="High-intent Meta &amp; Google Ads with conversion tracking &amp; strategy.">High-intent Meta &amp; Google Ads with conversion tracking &amp; strategy.</p>
           <ul class="package-features">
-            <li><i class="bi bi-check-circle-fill"></i><span>Conversion-Focused Landing Page &amp; Lead Form</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>Meta Ads &amp; Google Ads Management</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>4 Ad Creatives, 2 Video &amp; 4 Story Adaptations</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>20 Paid Keywords &amp; Audience Research</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>Weekly Optimisation &amp; Conversion Tracking</span></li>
+            <li data-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Lead Gen Website &amp; Landing Page (Up to 8 pages)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Meta &amp; Google Ads (Weekly Optimisation)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>4 Ad Creatives, 2 Ad Videos &amp; 4 Ad Stories</span></li>
+            <li data-no-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Google Ads Keyword &amp; Audience Research</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Pixel, Conversion Tracking &amp; LP Review</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Monthly Report &amp; 1 Strategy Review</span></li>
           </ul>
           <a href="contact.html" class="btn-outline-custom justify-content-center mt-auto">
             <span>Get Started</span>
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -468,17 +482,18 @@
         <div class="package-card h-100 d-flex flex-column">
           <h4>Complete Digital Growth</h4>
           <div class="package-price">₹44,999<span>/month</span></div>
-          <p class="package-desc">Full-stack website/e-commerce, SEO, social &amp; paid ads.</p>
+          <div class="package-setup-fee" data-with-website="+ ₹45,000 One-Time Website Fee" data-no-website="Marketing Only • No Website Fee">Marketing Only • No Website Fee</div>
+          <p class="package-desc" data-with-website="Complete business website, organic SEO, social, paid ads &amp; email." data-no-website="Full-funnel organic SEO, social media, paid ads &amp; email marketing.">Full-funnel organic SEO, social media, paid ads &amp; email marketing.</p>
           <ul class="package-features">
-            <li><i class="bi bi-check-circle-fill"></i><span>Advanced / E-commerce Site (Up to 10 pages)</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>3 Platforms (16 Posts, 8 Reels, 12 Stories)</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>Advanced SEO (25 Keywords, 10 Pages)</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>Meta &amp; Google Ads + Weekly Optimisation</span></li>
-            <li><i class="bi bi-check-circle-fill"></i><span>2 Email Campaigns &amp; Integrated Analytics</span></li>
+            <li data-website-only><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Complete Business Website (Up to 12 pages)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>3 Platforms (16 Posts, 4 Reels, 12 Stories)</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Meta &amp; Google Ads + Advanced SEO &amp; GBP</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>2 Email Campaigns/Month + Tracking</span></li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Monthly Report &amp; 1 Strategy Review</span></li>
           </ul>
           <a href="contact.html" class="btn-outline-custom justify-content-center mt-auto">
             <span>Get Started</span>
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -486,153 +501,148 @@
 
     <!-- Detailed Comparison Table -->
     <div class="comparison-table-wrap reveal-up">
-      <div class="table-responsive">
+      <div class="comparison-table-scroll" tabindex="0" role="region" aria-labelledby="packages-comparison-caption">
         <table class="table comparison-table">
+          <caption class="visually-hidden" id="packages-comparison-caption">Trivikra Tech Website Development and Digital Marketing Packages comparison across Online Presence, Online Growth, Performance Launch, and Complete Digital Growth plans.</caption>
           <thead>
             <tr>
-              <th>Services &amp; Features</th>
-              <th>Digital Presence <span class="plan-th-price">₹9,999 / month</span></th>
-              <th>Digital Growth <span class="plan-th-price">₹19,999 / month</span></th>
-              <th>Performance Marketing <span class="plan-th-price">₹24,999 / month</span></th>
-              <th>Complete Digital Growth <span class="plan-th-price">₹44,999 / month</span></th>
+              <th scope="col">Features &amp; Services</th>
+              <th scope="col">Online Presence <span class="plan-th-price" data-with-website="₹15,000 setup + ₹9,999/mo" data-no-website="₹9,999 / month">₹9,999 / month</span></th>
+              <th scope="col">Online Growth <span class="plan-th-price" data-with-website="₹25,000 setup + ₹19,999/mo" data-no-website="₹19,999 / month">₹19,999 / month</span></th>
+              <th scope="col">Performance Launch <span class="plan-th-price" data-with-website="₹30,000 setup + ₹24,999/mo" data-no-website="₹24,999 / month">₹24,999 / month</span></th>
+              <th scope="col">Complete Digital Growth <span class="plan-th-price" data-with-website="₹45,000 setup + ₹44,999/mo" data-no-website="₹44,999 / month">₹44,999 / month</span></th>
             </tr>
           </thead>
           <tbody>
+            <tr class="comparison-pricing-row" data-website-only>
+              <th scope="row">One-Time Website Fee</th>
+              <td>₹15,000</td>
+              <td class="col-featured">₹25,000</td>
+              <td>₹30,000</td>
+              <td>₹45,000</td>
+            </tr>
+            <tr class="comparison-pricing-row">
+              <th scope="row">Monthly Marketing Fee</th>
+              <td>₹9,999</td>
+              <td class="col-featured">₹19,999</td>
+              <td>₹24,999</td>
+              <td>₹44,999</td>
+            </tr>
+
             <!-- 01. Website Development -->
-            <tr class="comparison-category">
+            <tr class="comparison-category" data-website-only>
               <td colspan="5">01. Website Development</td>
             </tr>
-            <tr>
-              <td>Website Type</td>
-              <td>Basic Business Website</td>
-              <td class="col-featured">Business Website</td>
-              <td>Landing Page</td>
-              <td>Advanced Business / E-commerce</td>
+            <tr data-website-only>
+              <th scope="row">Website Type</th>
+              <td>Business Website</td>
+              <td class="col-featured">Multi-Page Website</td>
+              <td>Lead Generation Website</td>
+              <td>Complete Business Website</td>
             </tr>
-            <tr>
-              <td>UI Design</td>
-              <td>Template-based</td>
-              <td class="col-featured">Custom UI</td>
-              <td>Conversion-Focused UI</td>
-              <td>Custom UI/UX</td>
+            <tr data-website-only>
+              <th scope="row">Responsive Design</th>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
-            <tr>
-              <td>Website Pages</td>
-              <td>Up to 3</td>
-              <td class="col-featured">Up to 5</td>
-              <td>1 Landing Page</td>
-              <td>Up to 10</td>
+            <tr data-website-only>
+              <th scope="row">Pages</th>
+              <td>Up to 5</td>
+              <td class="col-featured">Up to 8</td>
+              <td>Up to 8</td>
+              <td>Up to 12</td>
             </tr>
-            <tr>
-              <td>Responsive Design</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
+            <tr data-website-only>
+              <th scope="row">Contact &amp; Enquiry Forms</th>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
-            <tr>
-              <td>Contact Form</td>
-              <td>Basic</td>
-              <td class="col-featured">Advanced</td>
-              <td>Lead Generation Form</td>
-              <td>Advanced</td>
+            <tr data-website-only>
+              <th scope="row">WhatsApp Integration</th>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
-            <tr>
-              <td>WhatsApp Integration</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
+            <tr data-website-only>
+              <th scope="row">Basic On-Page SEO Setup</th>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
-            <tr>
-              <td>Basic SEO Setup</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-            </tr>
-            <tr>
-              <td>E-commerce Functionality</td>
+            <tr data-website-only>
+              <th scope="row">Conversion-Focused Landing Page</th>
               <td>—</td>
               <td class="col-featured">—</td>
-              <td>—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
 
             <!-- 02. Social Media Management -->
             <tr class="comparison-category">
-              <td colspan="5">02. Social Media Management</td>
+              <td colspan="5" data-with-website="02. Social Media Management" data-no-website="01. Social Media Management">02. Social Media Management</td>
             </tr>
             <tr>
-              <td>Social Media Platforms</td>
+              <th scope="row">Platforms Managed</th>
               <td>2</td>
               <td class="col-featured">2–3</td>
               <td>2 Ad Platforms</td>
               <td>3</td>
             </tr>
             <tr>
-              <td>Static &amp; Carousel Posts</td>
+              <th scope="row">Static &amp; Carousel Posts</th>
               <td>8</td>
               <td class="col-featured">12</td>
               <td>4 Ad Creatives</td>
               <td>16</td>
             </tr>
             <tr>
-              <td>Reels</td>
+              <th scope="row">Reels</th>
               <td>—</td>
               <td class="col-featured">4</td>
-              <td>2 Ad Video Adaptations</td>
-              <td>8</td>
+              <td>2 Ad Videos</td>
+              <td>4</td>
             </tr>
             <tr>
-              <td>Stories</td>
+              <th scope="row">Stories</th>
               <td>4</td>
               <td class="col-featured">8</td>
-              <td>4 Ad Story Adaptations</td>
+              <td>4 Ad Stories</td>
               <td>12</td>
             </tr>
             <tr>
-              <td>Content Planning</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
+              <th scope="row">Content Planning</th>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
               <td>Ad Strategy</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
 
             <!-- 03. SEO & Organic Growth -->
             <tr class="comparison-category">
-              <td colspan="5">03. SEO &amp; Organic Growth</td>
+              <td colspan="5" data-with-website="03. SEO &amp; Organic Growth" data-no-website="02. SEO &amp; Organic Growth">03. SEO &amp; Organic Growth</td>
             </tr>
             <tr>
-              <td>SEO</td>
-              <td>Basic Website SEO</td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td>Landing Page SEO</td>
-              <td>Advanced SEO</td>
-            </tr>
-            <tr>
-              <td>Keyword Research</td>
+              <th scope="row">SEO &amp; Keyword Research</th>
               <td>—</td>
-              <td class="col-featured">10 Keywords</td>
-              <td>20 Paid Keywords</td>
-              <td>25 SEO Keywords</td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td>Google Ads Keyword Research</td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
             <tr>
-              <td>On-Page SEO</td>
+              <th scope="row">On-Page &amp; Local SEO</th>
               <td>Basic</td>
-              <td class="col-featured">5 Pages</td>
-              <td>Landing Page</td>
-              <td>10 Pages</td>
+              <td class="col-featured">Advanced</td>
+              <td>Basic</td>
+              <td>Advanced</td>
             </tr>
             <tr>
-              <td>Local SEO</td>
-              <td>—</td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-            </tr>
-            <tr>
-              <td>Google Business Profile</td>
+              <th scope="row">Google Business Profile</th>
               <td>Basic</td>
               <td class="col-featured">Advanced</td>
               <td>Advanced</td>
@@ -641,89 +651,92 @@
 
             <!-- 04. Paid Advertising -->
             <tr class="comparison-category">
-              <td colspan="5">04. Paid Advertising</td>
+              <td colspan="5" data-with-website="04. Paid Advertising" data-no-website="03. Paid Advertising">04. Paid Advertising</td>
             </tr>
             <tr>
-              <td>Meta Ads Management</td>
+              <th scope="row">Meta Ads Management</th>
               <td>—</td>
               <td class="col-featured">—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
             <tr>
-              <td>Google Ads Management</td>
+              <th scope="row">Google Ads Management</th>
               <td>—</td>
               <td class="col-featured">—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
             <tr>
-              <td>Audience Research</td>
+              <th scope="row">Audience &amp; Competitor Research</th>
               <td>—</td>
               <td class="col-featured">—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
             <tr>
-              <td>Campaign Optimisation</td>
+              <th scope="row">Campaign Optimisation</th>
               <td>—</td>
               <td class="col-featured">—</td>
               <td>Weekly</td>
               <td>Weekly</td>
             </tr>
             <tr>
-              <td>Conversion Tracking</td>
+              <th scope="row">Ad Copy &amp; Creative Design</th>
               <td>—</td>
               <td class="col-featured">—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-            </tr>
-            <tr>
-              <td>Landing Page Optimisation</td>
-              <td>—</td>
-              <td class="col-featured">—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
 
-            <!-- 05. Advanced Marketing -->
+            <!-- 05. Tracking & Analytics -->
             <tr class="comparison-category">
-              <td colspan="5">05. Advanced Marketing</td>
+              <td colspan="5" data-with-website="05. Tracking &amp; Analytics" data-no-website="04. Tracking &amp; Analytics">05. Tracking &amp; Analytics</td>
             </tr>
             <tr>
-              <td>Email Marketing</td>
+              <th scope="row">Pixel &amp; Conversion Tracking</th>
+              <td>—</td>
+              <td class="col-featured">—</td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Landing Page Review &amp; Recommendations</th>
+              <td>—</td>
+              <td class="col-featured">—</td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+            </tr>
+
+            <!-- 06. Email Marketing -->
+            <tr class="comparison-category">
+              <td colspan="5" data-with-website="06. Email Marketing" data-no-website="05. Email Marketing">06. Email Marketing</td>
+            </tr>
+            <tr>
+              <th scope="row">Email Campaigns</th>
               <td>—</td>
               <td class="col-featured">—</td>
               <td>—</td>
-              <td>2 Campaigns</td>
+              <td>2/month</td>
+            </tr>
+
+            <!-- 07. Reporting & Strategy -->
+            <tr class="comparison-category">
+              <td colspan="5" data-with-website="07. Reporting &amp; Strategy" data-no-website="06. Reporting &amp; Strategy">07. Reporting &amp; Strategy</td>
             </tr>
             <tr>
-              <td>Content Strategy</td>
-              <td>Basic</td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td>Ad Strategy</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
+              <th scope="row">Monthly Performance Report</th>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
+              <td><span class="badge-included"><i class="bi bi-check2" aria-hidden="true"></i> Included</span></td>
             </tr>
             <tr>
-              <td>Conversion Optimisation</td>
+              <th scope="row">Monthly Strategy &amp; Performance Review</th>
               <td>—</td>
               <td class="col-featured">—</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Included</span></td>
-            </tr>
-            <tr>
-              <td>Marketing Analytics</td>
-              <td>Basic</td>
-              <td class="col-featured">SEO + Social</td>
-              <td>Ads Performance</td>
-              <td>Integrated</td>
-            </tr>
-            <tr>
-              <td>Monthly Reporting</td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td class="col-featured"><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
-              <td><span class="badge-included"><i class="bi bi-check2"></i> Yes</span></td>
+              <td>1</td>
+              <td>1</td>
             </tr>
           </tbody>
         </table>
@@ -817,7 +830,7 @@
             </h3>
             <div id="faqCollapseSix" class="accordion-collapse collapse" aria-labelledby="faqHeadingSix" data-bs-parent="#marketingFaqAccordion">
               <div class="accordion-body">
-                Yes. While our Starter, Growth, and Enterprise packages cover the most common stages of growth, we routinely build custom engagements focused on a specific priority such as Local SEO, Google Ads lead generation, or a brand refresh. Reach out via our <a href="contact.html">contact page</a> for a tailored proposal.
+                Yes. While our Online Presence, Online Growth, Performance Launch, and Complete Digital Growth packages cover the most common stages of growth, we routinely build custom engagements focused on a specific priority such as Local SEO, Google Ads lead generation, or a brand refresh. Reach out via our <a href="contact.html">contact page</a> for a tailored proposal.
               </div>
             </div>
           </div>

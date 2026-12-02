@@ -18,6 +18,7 @@
     initQuoteModal();
     initBlogFilters();
     initServiceFilters();
+    initPackageWebsiteToggle();
     initTestimonialSlider();
   }
 
@@ -434,6 +435,32 @@
           }
         });
       });
+    });
+  }
+
+  /* ---------- Marketing Packages Website Toggle ---------- */
+  function initPackageWebsiteToggle() {
+    var packagesSection = document.getElementById('packages');
+    if (!packagesSection) return;
+
+    var websiteCheckbox = document.getElementById('noWebsiteCheck');
+    if (!websiteCheckbox) return;
+
+    var modeElements = packagesSection.querySelectorAll('[data-with-website][data-no-website]');
+
+    function setMode(includeWebsite) {
+      packagesSection.classList.toggle('is-no-website', !includeWebsite);
+
+      modeElements.forEach(function (el) {
+        var text = el.getAttribute(includeWebsite ? 'data-with-website' : 'data-no-website');
+        if (text !== null) el.textContent = text;
+      });
+    }
+
+    setMode(websiteCheckbox.checked);
+
+    websiteCheckbox.addEventListener('change', function () {
+      setMode(this.checked);
     });
   }
 

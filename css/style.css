@@ -1827,13 +1827,80 @@ h4 {
   font-weight: var(--fw-extrabold);
   color: var(--color-primary);
   line-height: 1.1;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
 }
 
 .package-price span {
   font-size: var(--fs-small);
   font-weight: var(--fw-medium);
   color: var(--color-text-muted);
+}
+
+.package-setup-fee {
+  display: inline-block;
+  margin: 0 auto 0.85rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  background: rgba(var(--color-primary-rgb), 0.08);
+  color: var(--color-primary);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+}
+
+#packages .section-header {
+  margin-bottom: var(--space-lg);
+}
+
+.packages-toolbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+}
+
+.packages-checkbox-wrap {
+  display: inline-flex;
+  align-items: center;
+}
+
+.packages-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-block-size: 44px;
+  margin: 0;
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.packages-checkbox-hint {
+  font-weight: var(--fw-medium);
+  color: var(--color-text-muted);
+}
+
+.packages-checkbox {
+  accent-color: var(--color-primary);
+  inline-size: 1.15em;
+  aspect-ratio: 1;
+  margin: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.packages-checkbox:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+#packages.is-no-website [data-website-only] {
+  display: none !important;
+}
+
+#packages:not(.is-no-website) [data-no-website-only] {
+  display: none !important;
 }
 
 /* ---------- Plan Comparison Table ---------- */
@@ -1846,10 +1913,22 @@ h4 {
   margin-top: var(--space-2xl);
 }
 
+.comparison-table-scroll {
+  overflow: auto;
+  max-inline-size: 100%;
+}
+
+.comparison-table-scroll:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: -3px;
+}
+
 .comparison-table {
   margin-bottom: 0;
   font-size: var(--fs-small);
-  min-width: 760px;
+  min-width: 780px;
+  border-collapse: separate;
+  border-spacing: 0;
 }
 
 .comparison-table thead th {
@@ -1866,33 +1945,53 @@ h4 {
   text-align: left;
   padding-left: 1.5rem;
   width: 24%;
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 2;
 }
 
 .comparison-table thead .plan-th-price {
   display: block;
   font-size: var(--fs-xs);
   font-weight: var(--fw-medium);
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.85);
   margin-top: 0.2rem;
 }
 
-.comparison-table tbody td {
+.comparison-table tbody td,
+.comparison-table tbody th {
   padding: 0.85rem 1rem;
   vertical-align: middle;
   text-align: center;
   color: var(--color-text-light);
-  border-color: var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
+.comparison-table tbody th[scope="row"],
 .comparison-table tbody td:first-child {
   text-align: left;
   padding-left: 1.5rem;
   font-weight: var(--fw-medium);
   color: var(--color-text);
+  position: sticky;
+  inset-inline-start: 0;
+  background: #FFFFFF;
+  z-index: 1;
+}
+
+.comparison-table tbody tr.comparison-pricing-row td,
+.comparison-table tbody tr.comparison-pricing-row th[scope="row"] {
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  background: rgba(var(--color-primary-rgb), 0.03);
+}
+
+.comparison-table tbody tr.comparison-pricing-row th[scope="row"] {
+  background: #F7F9FC;
 }
 
 .comparison-table tbody tr.comparison-category td {
-  background: rgba(var(--color-primary-rgb), 0.04);
+  background: rgba(var(--color-primary-rgb), 0.06);
   color: var(--color-primary);
   font-weight: var(--fw-bold);
   font-size: var(--fs-body);
