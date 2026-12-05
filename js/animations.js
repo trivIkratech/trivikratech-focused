@@ -53,21 +53,29 @@
     var stepObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-          stepObserver.unobserve(entry.target);
+          var el = entry.target;
+          var delay = parseInt(el.getAttribute('data-step-delay') || '0', 10);
+          el.classList.add('visible');
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+          setTimeout(function () {
+            el.style.transform = '';
+            el.style.transition = '';
+          }, delay + 600);
+          stepObserver.unobserve(el);
         }
       });
     }, {
-      threshold: 0.2,
+      threshold: 0.15,
       rootMargin: '0px 0px -40px 0px'
     });
 
     steps.forEach(function (step, index) {
+      var delay = index * 80;
+      step.setAttribute('data-step-delay', String(delay));
       step.style.opacity = '0';
-      step.style.transform = 'translateY(30px)';
-      step.style.transition = 'opacity 0.6s ease ' + (index * 0.15) + 's, transform 0.6s ease ' + (index * 0.15) + 's';
+      step.style.transform = 'translateY(24px)';
+      step.style.transition = 'opacity 0.55s ease ' + (delay / 1000) + 's, transform 0.55s ease ' + (delay / 1000) + 's';
       stepObserver.observe(step);
     });
   }

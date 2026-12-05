@@ -4,18 +4,20 @@
 
 /* ---------- Respect Reduced Motion ---------- */
 @media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+  html {
+    scroll-behavior: auto;
   }
 
   .hero-blob,
-  .hero-glass-element {
+  .hero-glass-element,
+  .scroll-indicator,
+  .liquid-shape,
+  .pulse-glow,
+  .btn-primary-custom,
+  .navbar-tt .btn-get-quote,
+  .btn-accent,
+  .animated-gradient,
+  .float-dot {
     animation: none !important;
   }
 
@@ -26,6 +28,7 @@
   .reveal-scale {
     opacity: 1 !important;
     transform: none !important;
+    transition: none !important;
   }
 }
 

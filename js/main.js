@@ -18,6 +18,7 @@
     initQuoteModal();
     initBlogFilters();
     initServiceFilters();
+    initProductFilters();
     initPackageWebsiteToggle();
     initTestimonialSlider();
   }
@@ -38,7 +39,7 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll(); // set initial state
 
-    // Set active nav link based on current page
+    // Set active nav link and aria-current="page" based on current page
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
     const navLinks = navbar.querySelectorAll('.nav-link');
 
@@ -46,6 +47,17 @@
       const href = link.getAttribute('href');
       if (href === currentPage || (currentPage === '' && href === 'index.html')) {
         link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
+      }
+      if ((currentPage === 'development.html' || currentPage === 'design.html') && href === 'services.html') {
+        link.classList.add('active');
+      }
+    });
+
+    navbar.querySelectorAll('.dropdown-item').forEach(function (item) {
+      if (item.getAttribute('href') === currentPage) {
+        item.setAttribute('aria-current', 'page');
+        item.classList.add('active');
       }
     });
   }
@@ -163,69 +175,88 @@
   }
 
   function bindFormValidation(form, onSuccess) {
+    function validateField(field) {
+      removeFieldError(field);
+      var value = field.value.trim();
+
+      if (field.hasAttribute('required') && !value) {
+        showFieldError(field, 'This field is required.');
+        return false;
+      }
+      if (field.type === 'email' && value && !isValidEmail(value)) {
+        showFieldError(field, 'Please enter a valid email address.');
+        return false;
+      }
+      if (field.name === 'phone' && value && !isValidPhone(value)) {
+        showFieldError(field, 'Please enter a valid phone number.');
+        return false;
+      }
+      return true;
+    }
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       form.classList.remove('was-validated');
 
       var isValid = true;
-      var fields = form.querySelectorAll('[required]');
+      var firstInvalid = null;
+      var controls = form.querySelectorAll('.form-control, .form-select');
 
-      fields.forEach(function (field) {
-        removeFieldError(field);
-
-        if (!field.value.trim()) {
-          showFieldError(field, 'This field is required.');
+      controls.forEach(function (field) {
+        field.dataset.touched = 'true';
+        if (!validateField(field)) {
           isValid = false;
-        } else if (field.type === 'email' && !isValidEmail(field.value)) {
-          showFieldError(field, 'Please enter a valid email address.');
-          isValid = false;
-        } else if (field.name === 'phone' && field.value.trim() && !isValidPhone(field.value)) {
-          showFieldError(field, 'Please enter a valid phone number.');
-          isValid = false;
+          if (!firstInvalid) firstInvalid = field;
         }
       });
 
-      var phoneField = form.querySelector('[name="phone"]');
-      if (phoneField && phoneField.value.trim() && !phoneField.hasAttribute('required') && !isValidPhone(phoneField.value)) {
-        showFieldError(phoneField, 'Please enter a valid phone number.');
-        isValid = false;
+      if (!isValid) {
+        if (firstInvalid) firstInvalid.focus();
+        return;
       }
 
-      if (isValid) {
-        var successMsg = form.querySelector('.form-success-msg');
-        if (successMsg) {
-          successMsg.style.display = 'block';
-          successMsg.textContent = 'Thank you for your enquiry. We will get back to you within 24 hours.';
-        }
+      var submitBtn = form.querySelector('[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
 
-        form.reset();
-
-        if (successMsg) {
-          successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
-
-        if (typeof onSuccess === 'function') onSuccess();
-
-        setTimeout(function () {
-          if (successMsg) successMsg.style.display = 'none';
-        }, 5000);
+      var successMsg = form.querySelector('.form-success-msg');
+      if (successMsg) {
+        successMsg.style.display = 'block';
+        successMsg.textContent = 'Thank you for your enquiry. Our team will get back to you within 24 hours.';
       }
+
+      form.reset();
+      controls.forEach(function (field) {
+        delete field.dataset.touched;
+        removeFieldError(field);
+      });
+
+      if (successMsg) {
+        successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      if (typeof onSuccess === 'function') onSuccess();
+
+      setTimeout(function () {
+        if (submitBtn) submitBtn.disabled = false;
+      }, 800);
+
+      setTimeout(function () {
+        if (successMsg) successMsg.style.display = 'none';
+      }, 6000);
     });
 
     form.querySelectorAll('.form-control, .form-select').forEach(function (field) {
       field.addEventListener('blur', function () {
-        if (field.hasAttribute('required') && !field.value.trim()) {
-          showFieldError(field, 'This field is required.');
-        } else if (field.type === 'email' && field.value.trim() && !isValidEmail(field.value)) {
-          showFieldError(field, 'Please enter a valid email address.');
-        } else {
-          removeFieldError(field);
+        if (field.value.trim() || field.dataset.touched === 'true') {
+          field.dataset.touched = 'true';
+          validateField(field);
         }
       });
 
       field.addEventListener('input', function () {
-        if (field.classList.contains('is-invalid') && field.value.trim()) {
-          removeFieldError(field);
+        field.dataset.touched = 'true';
+        if (field.classList.contains('is-invalid')) {
+          validateField(field);
         }
       });
     });
@@ -248,33 +279,31 @@
       '      </div>' +
       '      <div class="modal-body">' +
       '        <p class="text-muted small mb-4">Share your project requirements and our team will respond within 24 hours.</p>' +
-      '        <form class="contact-form" id="quotePopupForm" novalidate>' +
+      '        <form class="contact-form" id="quotePopupForm" aria-labelledby="quoteModalLabel" novalidate>' +
       '          <div class="row g-3">' +
       '            <div class="col-md-6">' +
       '              <label for="popupName" class="form-label">Full Name *</label>' +
-      '              <input type="text" class="form-control" id="popupName" name="name" placeholder="Your name" required>' +
+      '              <input type="text" class="form-control" id="popupName" name="name" autocomplete="name" placeholder="Your name" required>' +
       '            </div>' +
       '            <div class="col-md-6">' +
       '              <label for="popupEmail" class="form-label">Email Address *</label>' +
-      '              <input type="email" class="form-control" id="popupEmail" name="email" placeholder="you@company.com" required>' +
+      '              <input type="email" class="form-control" id="popupEmail" name="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" required>' +
       '            </div>' +
       '            <div class="col-md-6">' +
       '              <label for="popupPhone" class="form-label">Phone Number</label>' +
-      '              <input type="tel" class="form-control" id="popupPhone" name="phone" placeholder="+91 98765 43210">' +
+      '              <input type="tel" class="form-control" id="popupPhone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210">' +
       '            </div>' +
       '            <div class="col-md-6">' +
       '              <label for="popupService" class="form-label">Service Interested In</label>' +
       '              <select class="form-select" id="popupService" name="service">' +
       '                <option value="">Select a Service</option>' +
-      '                <option value="website">Website Development</option>' +
-      '                <option value="ecommerce">E-commerce Development</option>' +
-      '                <option value="webapp">Web Application / SaaS</option>' +
-      '                <option value="mobile">Mobile App Development</option>' +
-      '                <option value="uiux">UI/UX Design</option>' +
-      '                <option value="digital-marketing">Digital Marketing</option>' +
-      '                <option value="social-media">Social Media Management</option>' +
-      '                <option value="seo">SEO / Local SEO</option>' +
-      '                <option value="ads">Google &amp; Meta Ads</option>' +
+      '                <option value="web-development">Web Development</option>' +
+      '                <option value="software-web-app">Software &amp; Web Application</option>' +
+      '                <option value="mobile-application">Mobile Application</option>' +
+      '                <option value="ecommerce">E-commerce</option>' +
+      '                <option value="saas-development">SaaS Development</option>' +
+      '                <option value="ui-ux-product-design">UI/UX &amp; Product Design</option>' +
+      '                <option value="branding-creative-design">Branding &amp; Creative Design</option>' +
       '                <option value="other">Other</option>' +
       '              </select>' +
       '            </div>' +
@@ -295,7 +324,7 @@
       '              <textarea class="form-control" id="popupMessage" name="message" rows="3" placeholder="Tell us about your goals, timeline, or questions..." required></textarea>' +
       '            </div>' +
       '            <div class="col-12">' +
-      '              <div class="form-success-msg" role="status"></div>' +
+      '              <div class="form-success-msg" role="status" aria-live="polite"></div>' +
       '            </div>' +
       '            <div class="col-12">' +
       '              <button type="submit" class="btn-primary-custom w-100 justify-content-center">Submit Enquiry <i class="bi bi-send ms-1"></i></button>' +
@@ -317,14 +346,7 @@
       bindFormValidation(popupForm);
     }
 
-    var quoteTriggers = document.querySelectorAll(
-      '.btn-get-quote, [data-open-quote], ' +
-      'a[href="contact.html"].btn-primary-custom, ' +
-      'a[href="contact.html"].btn-outline-custom, ' +
-      'a[href="contact.html"].btn-accent, ' +
-      'a[href="contact.html"].btn-glass, ' +
-      'a[href="contact.html"].btn-link-custom'
-    );
+    var quoteTriggers = document.querySelectorAll('.btn-get-quote, [data-open-quote]');
 
     quoteTriggers.forEach(function (trigger) {
       trigger.addEventListener('click', function (e) {
@@ -343,17 +365,22 @@
 
   function showFieldError(field, message) {
     field.classList.add('is-invalid');
+    field.setAttribute('aria-invalid', 'true');
     var feedback = field.parentElement.querySelector('.invalid-feedback');
     if (!feedback) {
       feedback = document.createElement('div');
       feedback.className = 'invalid-feedback';
+      feedback.id = (field.id || field.name || 'field') + '-error';
       field.parentElement.appendChild(feedback);
     }
     feedback.textContent = message;
+    if (feedback.id) field.setAttribute('aria-describedby', feedback.id);
   }
 
   function removeFieldError(field) {
     field.classList.remove('is-invalid');
+    field.removeAttribute('aria-invalid');
+    field.removeAttribute('aria-describedby');
     var feedback = field.parentElement.querySelector('.invalid-feedback');
     if (feedback) feedback.textContent = '';
   }
@@ -422,12 +449,45 @@
 
     filterBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        filterBtns.forEach(function (b) {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
 
         var category = btn.getAttribute('data-filter');
 
         serviceCards.forEach(function (card) {
+          if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
+
+  /* ---------- Product Category Filters ---------- */
+  function initProductFilters() {
+    var filterBtns = document.querySelectorAll('.product-filter-btn');
+    var productCards = document.querySelectorAll('.product-filter-item');
+
+    if (filterBtns.length === 0 || productCards.length === 0) return;
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
+
+        var category = btn.getAttribute('data-filter');
+
+        productCards.forEach(function (card) {
           if (category === 'all' || card.getAttribute('data-category') === category) {
             card.style.display = '';
           } else {

@@ -4,304 +4,298 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us | Trivikra Tech</title>
-  <meta name="description" content="Get in touch with Trivikra Tech. Tell us about your project and let us help you build, scale and grow your business.">
+  <meta name="description" content="Get in touch with Trivikra Tech for web development, software &amp; web apps, mobile apps, e-commerce, SaaS, UI/UX, or brand design.">
   <meta property="og:title" content="Contact Us | Trivikra Tech">
-  <meta property="og:description" content="Get in touch with Trivikra Tech. Tell us about your project and let us help you build, scale and grow your business.">
+  <meta property="og:description" content="Get in touch with Trivikra Tech. Tell us about your development or design project.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://trivikratech.com/contact.html">
   <link rel="canonical" href="https://trivikratech.com/contact.html">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/images/Contact-hero.webp" fetchpriority="high">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <style>
-  .back-to-top{position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--color-primary);color:#fff;font-size:1.2rem;opacity:0;visibility:hidden;transition:all .3s ease;z-index:999;box-shadow:var(--shadow-md)}
-  .back-to-top.visible{opacity:1;visibility:visible}
-  .back-to-top:hover{background:var(--color-secondary);transform:translateY(-3px);color:#fff}
-  .testimonial-slide{display:none}
-  .testimonial-slide.active{display:block}
-  .testimonial-dots{display:flex;justify-content:center;gap:.5rem;margin-top:1.5rem}
-  .testimonial-dot{width:10px;height:10px;border-radius:50%;border:none;background:var(--color-border);cursor:pointer;transition:all .3s}
-  .testimonial-dot.active{background:var(--color-primary);transform:scale(1.2)}
-</style>
 </head>
 <body>
 
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
 <!-- Navigation -->
-<nav class="navbar navbar-expand-lg navbar-tt fixed-top">
-  <div class="container">
-    <a class="navbar-brand" href="index.html"><img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-      <i class="bi bi-list"></i>
-    </button>
-    <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
-          <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-            <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2"></i>Development</a></li>
-            <li><a class="dropdown-item" href="marketing.html"><i class="bi bi-graph-up-arrow me-2"></i>Marketing</a></li>
-          </ul>
-        </li>
-        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
-      </ul>
-      <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
-    </div>
-  </div>
-</nav>
-
-<!-- Page Hero -->
-<section class="page-hero hero-has-bg" style="background-image: url('assets/images/Contact-hero.jpg');">
-  <div class="hero-bg-shapes" aria-hidden="true">
-    <div class="hero-blob hero-blob-1"></div>
-    <div class="hero-blob hero-blob-2"></div>
-  </div>
-  <div class="container position-relative">
-    <nav aria-label="breadcrumb" class="reveal-up">
-      <ol class="breadcrumb">
-        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-        <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
-      </ol>
-    </nav>
-    <h1 class="reveal-up stagger-1">Get in Touch</h1>
-    <p class="reveal-up stagger-2">Tell us about your project. Let's explore how we can help you move forward.</p>
-  </div>
-</section>
-
-<!-- Contact Section -->
-<section class="section">
-  <div class="container">
-    <div class="row g-5 align-items-start">
-      <!-- Left Column: Contact Form -->
-      <div class="col-lg-7 reveal-up">
-        <div class="premium-card p-4 p-md-5">
-          <span class="section-label">Send Us a Message</span>
-          <h2 class="h3 mb-4">Start a Conversation</h2>
-
-          <form class="contact-form" id="contactForm" novalidate>
-            <div class="row g-3 mb-3">
-              <div class="col-md-6">
-                <label for="contactName" class="form-label">Full Name <span class="text-accent">*</span></label>
-                <input type="text" class="form-control" id="contactName" name="name" placeholder="Your full name" required>
-              </div>
-              <div class="col-md-6">
-                <label for="contactEmail" class="form-label">Email Address <span class="text-accent">*</span></label>
-                <input type="email" class="form-control" id="contactEmail" name="email" placeholder="you@company.com" required>
-              </div>
-            </div>
-
-            <div class="row g-3 mb-3">
-              <div class="col-md-6">
-                <label for="contactPhone" class="form-label">Phone Number</label>
-                <input type="tel" class="form-control" id="contactPhone" name="phone" placeholder="+91 98765 43210">
-              </div>
-              <div class="col-md-6">
-                <label for="contactCompany" class="form-label">Company Name</label>
-                <input type="text" class="form-control" id="contactCompany" name="company" placeholder="Your company or brand">
-              </div>
-            </div>
-
-            <div class="row g-3 mb-3">
-              <div class="col-md-6">
-                <label for="contactService" class="form-label">Service Interested In</label>
-                <select class="form-select" id="contactService" name="service">
-                  <option value="" selected>Select a Service</option>
-                  <option value="Website Development">Website Development</option>
-                  <option value="E-commerce Development">E-commerce Development</option>
-                  <option value="Web Application">Web Application</option>
-                  <option value="SaaS Development">SaaS Development</option>
-                  <option value="Mobile App Development">Mobile App Development</option>
-                  <option value="UI/UX Design">UI/UX Design</option>
-                  <option value="Digital Marketing">Digital Marketing</option>
-                  <option value="Social Media Management">Social Media Management</option>
-                  <option value="SEO Services">SEO Services</option>
-                  <option value="Google Ads">Google Ads</option>
-                  <option value="Lead Generation">Lead Generation</option>
-                  <option value="Branding">Branding</option>
-                  <option value="Other">Other</option>
-                </select>
-              </div>
-              <div class="col-md-6">
-                <label for="contactBudget" class="form-label">Project Budget</label>
-                <select class="form-select" id="contactBudget" name="budget">
-                  <option value="" selected>Select Budget Range</option>
-                  <option value="Under ₹50,000">Under ₹50,000</option>
-                  <option value="₹50,000 - ₹1,00,000">₹50,000 - ₹1,00,000</option>
-                  <option value="₹1,00,000 - ₹3,00,000">₹1,00,000 - ₹3,00,000</option>
-                  <option value="₹3,00,000 - ₹5,00,000">₹3,00,000 - ₹5,00,000</option>
-                  <option value="₹5,00,000+">₹5,00,000+</option>
-                  <option value="Not Sure Yet">Not Sure Yet</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="mb-4">
-              <label for="contactMessage" class="form-label">Project Details <span class="text-accent">*</span></label>
-              <textarea class="form-control" id="contactMessage" name="message" rows="5" placeholder="Share your goals, timeline, and any specific requirements..." required></textarea>
-            </div>
-
-            <div class="form-success-msg mb-3" role="status" aria-live="polite"></div>
-
-            <button type="submit" class="btn-primary-custom w-100 justify-content-center">
-              <span>Submit Enquiry</span>
-              <i class="bi bi-arrow-right"></i>
-            </button>
-
-            <p class="text-muted text-center mt-3 mb-0" style="font-size: var(--fs-xs);">
-              <i class="bi bi-shield-check me-1"></i>Your information is safe with us. We will respond within 24 hours.
-            </p>
-          </form>
-        </div>
-      </div>
-
-      <!-- Right Column: Contact Info -->
-      <div class="col-lg-5 reveal-up stagger-2">
-        <span class="section-label">Contact Details</span>
-        <h2 class="h3 mb-4">Reach Out Directly</h2>
-
-        <div class="d-flex flex-column gap-3">
-          <div class="premium-card d-flex align-items-start gap-3">
-            <div class="icon-box">
-              <i class="bi bi-envelope"></i>
-            </div>
-            <div>
-              <h4 class="h6 mb-1">Email</h4>
-              <a href="mailto:info.sales@trivikratech.com" class="text-muted">info.sales@trivikratech.com</a>
-            </div>
-          </div>
-
-          <div class="premium-card d-flex align-items-start gap-3">
-            <div class="icon-box icon-box--accent">
-              <i class="bi bi-telephone"></i>
-            </div>
-            <div>
-              <h4 class="h6 mb-1">Phone</h4>
-              <a href="tel:+919270230778" class="text-muted">+91 92702 30778</a>
-            </div>
-          </div>
-
-          <div class="premium-card d-flex align-items-start gap-3">
-            <div class="icon-box">
-              <i class="bi bi-geo-alt"></i>
-            </div>
-            <div>
-              <h4 class="h6 mb-1">Location</h4>
-              <p class="text-muted mb-0">India</p>
-            </div>
-          </div>
-
-          <div class="premium-card d-flex align-items-start gap-3">
-            <div class="icon-box icon-box--accent">
-              <i class="bi bi-clock"></i>
-            </div>
-            <div>
-              <h4 class="h6 mb-1">Working Hours</h4>
-              <p class="text-muted mb-0">Mon–Fri, 10:00 AM – 7:00 PM IST</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Social Media Links -->
-        <div class="premium-card mt-4">
-          <h4 class="h6 mb-2">Follow Us</h4>
-          <p class="text-muted mb-3" style="font-size: var(--fs-small);">Stay connected for project updates, insights, and digital growth tips.</p>
-          <div class="d-flex gap-2 flex-wrap">
-            <a href="#" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="LinkedIn">
-              <i class="bi bi-linkedin"></i>
-            </a>
-            <a href="#" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="Twitter">
-              <i class="bi bi-twitter-x"></i>
-            </a>
-            <a href="#" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="Instagram">
-              <i class="bi bi-instagram"></i>
-            </a>
-            <a href="#" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="Facebook">
-              <i class="bi bi-facebook"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA Section -->
-<section class="cta-section text-center">
-  <div class="container position-relative">
-    <h2 class="reveal-up">Prefer a Quick Chat?</h2>
-    <p class="reveal-up stagger-1">Book a focused discovery call with our team to discuss your goals, timeline, and the right approach for your business.</p>
-    <div class="cta-buttons reveal-up stagger-2">
-      <a href="#contactForm" class="btn btn-accent">
-        <i class="bi bi-calendar-check"></i>
-        <span>Book a Discovery Call</span>
+<header>
+  <nav class="navbar navbar-expand-lg navbar-tt fixed-top" aria-label="Primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo" width="137" height="40">
       </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2" aria-hidden="true"></i>Development</a></li>
+              <li><a class="dropdown-item" href="design.html"><i class="bi bi-palette me-2" aria-hidden="true"></i>Design</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="services.html"><i class="bi bi-grid me-2" aria-hidden="true"></i>All Services</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
+      </div>
     </div>
-  </div>
-</section>
+  </nav>
+</header>
+
+<main id="main-content" tabindex="-1">
+  <!-- Page Hero -->
+  <section class="page-hero hero-has-bg" style="background-image: url('assets/images/Contact-hero.webp');">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
+    </div>
+    <div class="container position-relative">
+      <nav aria-label="breadcrumb" class="reveal-up">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+        </ol>
+      </nav>
+      <h1 class="reveal-up stagger-1">Get in Touch</h1>
+      <p class="reveal-up stagger-2">Tell us about your project. Let's explore how we can help you move forward.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <!-- Left Column: Contact Form -->
+        <div class="col-lg-7 reveal-up">
+          <div class="premium-card p-4 p-md-5">
+            <span class="section-label">Send Us a Message</span>
+            <h2 id="contact-form-heading" class="h3 mb-4">Start a Conversation</h2>
+
+            <form class="contact-form" id="contactForm" aria-labelledby="contact-form-heading" novalidate>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Full Name <span class="text-accent" aria-hidden="true">*</span></label>
+                  <input type="text" class="form-control" id="contactName" name="name" autocomplete="name" placeholder="Your full name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Email Address <span class="text-accent" aria-hidden="true">*</span></label>
+                  <input type="email" class="form-control" id="contactEmail" name="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" required>
+                </div>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="contactPhone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="contactPhone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210">
+                </div>
+                <div class="col-md-6">
+                  <label for="contactCompany" class="form-label">Company Name</label>
+                  <input type="text" class="form-control" id="contactCompany" name="company" autocomplete="organization" placeholder="Your company or brand">
+                </div>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="contactService" class="form-label">Service Interested In</label>
+                  <select class="form-select" id="contactService" name="service">
+                    <option value="">Select a Service</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="Software &amp; Web Application">Software &amp; Web Application</option>
+                    <option value="Mobile Application">Mobile Application</option>
+                    <option value="E-commerce">E-commerce</option>
+                    <option value="SaaS Development">SaaS Development</option>
+                    <option value="UI/UX &amp; Product Design">UI/UX &amp; Product Design</option>
+                    <option value="Branding &amp; Creative Design">Branding &amp; Creative Design</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactBudget" class="form-label">Project Budget</label>
+                  <select class="form-select" id="contactBudget" name="budget">
+                    <option value="">Select Budget Range</option>
+                    <option value="Under ₹50,000">Under &#8377;50,000</option>
+                    <option value="₹50,000 - ₹1,00,000">&#8377;50,000 - &#8377;1,00,000</option>
+                    <option value="₹1,00,000 - ₹3,00,000">&#8377;1,00,000 - &#8377;3,00,000</option>
+                    <option value="₹3,00,000 - ₹5,00,000">&#8377;3,00,000 - &#8377;5,00,000</option>
+                    <option value="₹5,00,000+">&#8377;5,00,000+</option>
+                    <option value="Not Sure Yet">Not Sure Yet</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="contactMessage" class="form-label">Project Details <span class="text-accent" aria-hidden="true">*</span></label>
+                <textarea class="form-control" id="contactMessage" name="message" rows="5" placeholder="Share your goals, timeline, and any specific requirements..." required></textarea>
+              </div>
+
+              <div class="form-success-msg mb-3" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn-primary-custom w-100 justify-content-center">
+                <span>Submit Enquiry</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+
+              <p class="text-muted text-center mt-3 mb-0" style="font-size: var(--fs-xs);">
+                <i class="bi bi-shield-check me-1" aria-hidden="true"></i>Your information is safe with us. We will respond within 24 hours.
+              </p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Info -->
+        <div class="col-lg-5 reveal-up stagger-2">
+          <span class="section-label">Contact Details</span>
+          <h2 class="h3 mb-4">Reach Out Directly</h2>
+
+          <div class="d-flex flex-column gap-3">
+            <div class="premium-card d-flex align-items-start gap-3">
+              <div class="icon-box"><i class="bi bi-envelope" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="h6 mb-1">Email</h3>
+                <a href="mailto:info.sales@trivikratech.com" class="text-muted">info.sales@trivikratech.com</a>
+              </div>
+            </div>
+
+            <div class="premium-card d-flex align-items-start gap-3">
+              <div class="icon-box icon-box--accent"><i class="bi bi-telephone" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="h6 mb-1">Phone</h3>
+                <a href="tel:+919270230778" class="text-muted">+91 92702 30778</a>
+              </div>
+            </div>
+
+            <div class="premium-card d-flex align-items-start gap-3">
+              <div class="icon-box"><i class="bi bi-geo-alt" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="h6 mb-1">Location</h3>
+                <p class="text-muted mb-0">India</p>
+              </div>
+            </div>
+
+            <div class="premium-card d-flex align-items-start gap-3">
+              <div class="icon-box icon-box--accent"><i class="bi bi-clock" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="h6 mb-1">Working Hours</h3>
+                <p class="text-muted mb-0">Mon–Fri, 10:00 AM – 7:00 PM IST</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="premium-card mt-4">
+            <h3 class="h6 mb-2">Follow Us</h3>
+            <p class="text-muted mb-3" style="font-size: var(--fs-small);">Stay connected for product launches, design work, and engineering updates.</p>
+            <div class="d-flex gap-2 flex-wrap">
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="LinkedIn">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="X (Twitter)">
+                <i class="bi bi-twitter-x" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="Instagram">
+                <i class="bi bi-instagram" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="icon-box" style="width: 44px; height: 44px; font-size: 1.15rem;" aria-label="Facebook">
+                <i class="bi bi-facebook" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section animated-gradient text-center">
+    <div class="container position-relative">
+      <h2 class="reveal-up">Prefer a Quick Chat?</h2>
+      <p class="reveal-up stagger-1">Send us your details above or request a discovery call to discuss scope, timeline, and the right approach for your product.</p>
+      <div class="cta-buttons reveal-up stagger-2">
+        <a href="#contactForm" class="btn-accent">
+          <i class="bi bi-calendar-check" aria-hidden="true"></i>
+          <span>Jump to Enquiry Form</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
 
 <!-- Footer -->
 <footer class="footer">
   <div class="container">
     <div class="row g-4">
       <div class="col-lg-3 col-md-6">
-        <div class="footer-brand"><a href="index.html" aria-label="Trivikra Tech Home"><img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo"></a></div>
-        <p class="footer-desc">From powerful digital products to performance-driven marketing, we help businesses build, scale and grow in the digital world.</p>
+        <div class="footer-brand">
+          <a href="index.html" aria-label="Trivikra Tech Home">
+            <img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo" width="150" height="44" loading="lazy">
+          </a>
+        </div>
+        <p class="footer-desc">Engineering scalable digital products and human-centred design systems that help ambitious businesses launch, scale, and stand out.</p>
         <div class="footer-social">
-          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
         </div>
       </div>
       <div class="col-lg-2 col-md-6">
         <h5>Development</h5>
         <ul class="footer-links">
-          <li><a href="development.html">Web Development</a></li>
-          <li><a href="development.html">E-commerce</a></li>
-          <li><a href="development.html">Web Applications</a></li>
-          <li><a href="development.html">SaaS Development</a></li>
-          <li><a href="development.html">Mobile Apps</a></li>
-          <li><a href="development.html">UI/UX Design</a></li>
+          <li><a href="development.html#web-development">Web Development</a></li>
+          <li><a href="development.html#software-web-app">Software &amp; Web Apps</a></li>
+          <li><a href="development.html#mobile-application">Mobile Applications</a></li>
+          <li><a href="development.html#ecommerce">E-commerce</a></li>
+          <li><a href="development.html#saas-development">SaaS Development</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-6">
-        <h5>Marketing</h5>
+        <h5>Design</h5>
         <ul class="footer-links">
-          <li><a href="marketing.html">Digital Marketing</a></li>
-          <li><a href="marketing.html">Social Media</a></li>
-          <li><a href="marketing.html">SEO Services</a></li>
-          <li><a href="marketing.html">Google Ads</a></li>
-          <li><a href="marketing.html">Lead Generation</a></li>
-          <li><a href="marketing.html">Branding</a></li>
+          <li><a href="design.html#ui-ux-design">UI/UX &amp; Product Design</a></li>
+          <li><a href="design.html#branding-design">Branding &amp; Creative</a></li>
+          <li><a href="design.html#saas-dashboard-design">SaaS &amp; Dashboard Design</a></li>
+          <li><a href="design.html#design-systems">Design Systems</a></li>
+          <li><a href="design.html#brand-identity">Brand Identity &amp; Logo</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-6">
         <h5>Quick Links</h5>
         <ul class="footer-links">
-          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="blog.html">Blog</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
       <div class="col-lg-3 col-md-6">
         <h5>Contact</h5>
         <ul class="footer-links">
-          <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2"></i>info.sales@trivikratech.com</a></li>
-          <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2"></i>+91 92702 30778</a></li>
+          <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2" aria-hidden="true"></i>info.sales@trivikratech.com</a></li>
+          <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+91 92702 30778</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 Trivikra Tech. All rights reserved.</p>
       <div class="footer-bottom-links">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
+        <a href="contact.html">Start a Project</a>
+        <a href="services.html">Our Services</a>
       </div>
     </div>
   </div>
@@ -309,12 +303,12 @@
 
 <!-- Back to Top -->
 <a href="#" class="back-to-top" aria-label="Back to top">
-  <i class="bi bi-arrow-up"></i>
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
 </a>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/interactions.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/interactions.js" defer></script>
 </body>
 </html>

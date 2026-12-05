@@ -3,65 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Services | Trivikra Tech</title>
-  <meta name="description" content="Explore Trivikra Tech's comprehensive development and marketing services designed to help businesses build, scale and grow.">
+  <title>Our Services | Development &amp; Design | Trivikra Tech</title>
+  <meta name="description" content="Explore Trivikra Tech's Development (web, software, mobile, e-commerce, SaaS) and Design (UI/UX &amp; product design, branding &amp; creative design) services.">
   <meta property="og:title" content="Our Services | Trivikra Tech">
-  <meta property="og:description" content="Explore Trivikra Tech's comprehensive development and marketing services designed to help businesses build, scale and grow.">
+  <meta property="og:description" content="Explore Trivikra Tech's Development and Design services built to turn ideas into scalable digital products.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://trivikratech.com/services.html">
   <link rel="canonical" href="https://trivikratech.com/services.html">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/images/Services-hero.webp" fetchpriority="high">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <style>
-    .back-to-top{position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--color-primary);color:#fff;font-size:1.2rem;opacity:0;visibility:hidden;transition:all .3s ease;z-index:999;box-shadow:var(--shadow-md)}
-    .back-to-top.visible{opacity:1;visibility:visible}
-    .back-to-top:hover{background:var(--color-secondary);transform:translateY(-3px);color:#fff}
-    .testimonial-slide{display:none}
-    .testimonial-slide.active{display:block}
-    .testimonial-dots{display:flex;justify-content:center;gap:.5rem;margin-top:1.5rem}
-    .testimonial-dot{width:10px;height:10px;border-radius:50%;border:none;background:var(--color-border);cursor:pointer;transition:all .3s}
-    .testimonial-dot.active{background:var(--color-primary);transform:scale(1.2)}
-  </style>
 </head>
 <body>
 
-<!-- Navigation -->
-<nav class="navbar navbar-expand-lg navbar-tt fixed-top">
-  <div class="container">
-    <a class="navbar-brand" href="index.html"><img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-      <i class="bi bi-list"></i>
-    </button>
-    <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
-          <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-            <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2"></i>Development</a></li>
-            <li><a class="dropdown-item" href="marketing.html"><i class="bi bi-graph-up-arrow me-2"></i>Marketing</a></li>
-          </ul>
-        </li>
-        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
-      </ul>
-      <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
-    </div>
-  </div>
-</nav>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
-<main>
+<!-- Navigation -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-tt fixed-top" aria-label="Primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo" width="137" height="40">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Services</a>
+            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2" aria-hidden="true"></i>Development</a></li>
+              <li><a class="dropdown-item" href="design.html"><i class="bi bi-palette me-2" aria-hidden="true"></i>Design</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item active" href="services.html" aria-current="page"><i class="bi bi-grid me-2" aria-hidden="true"></i>All Services</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content" tabindex="-1">
   <!-- Page Hero -->
-  <section class="page-hero hero-has-bg" style="background-image: url('assets/images/Services-hero.jpg');">
+  <section class="page-hero hero-has-bg" style="background-image: url('assets/images/Services-hero.webp');">
     <div class="hero-bg-shapes" aria-hidden="true">
-      <div class="hero-blob hero-blob-1" style="width: 340px; height: 340px; opacity: 0.25;"></div>
-      <div class="hero-blob hero-blob-2" style="width: 280px; height: 280px; opacity: 0.25;"></div>
-      <div class="hero-blob hero-blob-3" style="width: 220px; height: 220px; opacity: 0.25;"></div>
+      <div class="hero-blob hero-blob-1"></div>
+      <div class="hero-blob hero-blob-2"></div>
     </div>
     <div class="container position-relative">
       <nav aria-label="breadcrumb" class="reveal-up">
@@ -71,7 +72,7 @@
         </ol>
       </nav>
       <h1 class="reveal-up stagger-1">Our Services</h1>
-      <p class="reveal-up stagger-2">Comprehensive development and marketing solutions to transform your business.</p>
+      <p class="reveal-up stagger-2">End-to-end software development and product design built to help businesses launch, scale, and stand out.</p>
     </div>
   </section>
 
@@ -80,8 +81,8 @@
     <div class="container">
       <div class="section-header reveal-up">
         <span class="section-label">What We Do</span>
-        <h2 class="section-title">Two Core Pillars Built for Growth</h2>
-        <p class="section-subtitle">We unite full-stack product engineering and performance-focused marketing under one roof, so every digital touchpoint works together seamlessly to attract, convert, and retain customers.</p>
+        <h2 class="section-title">Development &amp; Design Under One Roof</h2>
+        <p class="section-subtitle">Our two specialised practices work together seamlessly—turning product strategy into thoughtful user interfaces, distinctive brand systems, and scalable code.</p>
       </div>
 
       <div class="row g-4">
@@ -90,54 +91,101 @@
           <div class="service-mega-card service-mega-card--dev card-shine h-100 reveal-up stagger-1">
             <div>
               <div class="service-icon">
-                <i class="bi bi-code-slash"></i>
+                <i class="bi bi-code-slash" aria-hidden="true"></i>
               </div>
               <h3>Development</h3>
-              <p class="service-desc">From high-converting marketing websites to multi-tenant SaaS platforms and cross-platform mobile apps, we engineer fast, secure, and maintainable digital products tailored to your business goals.</p>
-              <div class="service-tags">
-                <span class="service-tag tag-shimmer">Web Development</span>
-                <span class="service-tag tag-shimmer">E-commerce Solutions</span>
-                <span class="service-tag tag-shimmer">Web Applications</span>
-                <span class="service-tag tag-shimmer">SaaS Development</span>
-                <span class="service-tag tag-shimmer">Mobile App Development</span>
-                <span class="service-tag tag-shimmer">UI/UX Design</span>
-                <span class="service-tag tag-shimmer">Custom APIs &amp; Integrations</span>
-                <span class="service-tag tag-shimmer">Cloud &amp; DevOps</span>
-                <span class="service-tag tag-shimmer">Maintenance &amp; Support</span>
-              </div>
+              <p class="service-desc">From fast marketing websites to custom web applications, mobile apps, e-commerce platforms, and multi-tenant SaaS products—engineered for speed, security, and growth.</p>
+
+              <ul class="service-pillar-list">
+                <li class="service-pillar-item">
+                  <i class="bi bi-globe" aria-hidden="true"></i>
+                  <div>
+                    <strong>Web Development</strong>
+                    <span>Responsive business websites, landing pages, and technical SEO foundations.</span>
+                  </div>
+                </li>
+                <li class="service-pillar-item">
+                  <i class="bi bi-window-stack" aria-hidden="true"></i>
+                  <div>
+                    <strong>Software &amp; Web Applications</strong>
+                    <span>Custom portals, internal dashboards, and workflow automation tools.</span>
+                  </div>
+                </li>
+                <li class="service-pillar-item">
+                  <i class="bi bi-phone" aria-hidden="true"></i>
+                  <div>
+                    <strong>Mobile Applications</strong>
+                    <span>Reliable iOS and Android apps synced cleanly with your backend APIs.</span>
+                  </div>
+                </li>
+                <li class="service-pillar-item">
+                  <i class="bi bi-cart3" aria-hidden="true"></i>
+                  <div>
+                    <strong>E-commerce</strong>
+                    <span>High-converting storefronts, checkout flows, and inventory automation.</span>
+                  </div>
+                </li>
+                <li class="service-pillar-item">
+                  <i class="bi bi-cloud-check" aria-hidden="true"></i>
+                  <div>
+                    <strong>SaaS Development</strong>
+                    <span>Multi-tenant cloud platforms built from MVP to recurring subscription scale.</span>
+                  </div>
+                </li>
+              </ul>
             </div>
             <div>
               <a href="development.html" class="btn-primary-custom">
-                Explore Development <i class="bi bi-arrow-right"></i>
+                Explore Development <i class="bi bi-arrow-right" aria-hidden="true"></i>
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Marketing Card -->
+        <!-- Design Card -->
         <div class="col-lg-6">
-          <div class="service-mega-card service-mega-card--mkt card-shine h-100 reveal-up stagger-2">
+          <div class="service-mega-card service-mega-card--design card-shine h-100 reveal-up stagger-2">
             <div>
               <div class="service-icon">
-                <i class="bi bi-graph-up-arrow"></i>
+                <i class="bi bi-palette" aria-hidden="true"></i>
               </div>
-              <h3>Marketing</h3>
-              <p class="service-desc">We craft measurable, ROI-driven growth campaigns that elevate brand visibility, capture qualified demand, and turn clicks into lasting customer relationships across search, social, and paid media.</p>
+              <h3>Design</h3>
+              <p class="service-desc">Human-centred digital product interfaces and memorable visual identities—bridging UX research, Figma systems, and creative direction.</p>
+
+              <div class="design-subbranch-grid">
+                <div class="design-subbranch-box">
+                  <h4><i class="bi bi-layers" aria-hidden="true"></i>UI/UX &amp; Product Design</h4>
+                  <ul class="design-subbranch-list">
+                    <li>Website &amp; Web App Design</li>
+                    <li>Mobile App Design</li>
+                    <li>SaaS &amp; Dashboard Design</li>
+                    <li>UX Research &amp; Strategy</li>
+                    <li>Wireframing &amp; Prototyping</li>
+                    <li>Design Systems</li>
+                  </ul>
+                </div>
+
+                <div class="design-subbranch-box">
+                  <h4><i class="bi bi-brush" aria-hidden="true"></i>Branding &amp; Creative Design</h4>
+                  <ul class="design-subbranch-list">
+                    <li>Brand Identity &amp; Logo Design</li>
+                    <li>Graphic Design</li>
+                    <li>Social Media Creatives</li>
+                    <li>Marketing &amp; Advertising Designs</li>
+                  </ul>
+                </div>
+              </div>
+
               <div class="service-tags">
-                <span class="service-tag tag-shimmer">Digital Marketing</span>
-                <span class="service-tag tag-shimmer">Social Media Marketing</span>
-                <span class="service-tag tag-shimmer">SEO Services</span>
-                <span class="service-tag tag-shimmer">Google Ads &amp; PPC</span>
-                <span class="service-tag tag-shimmer">Lead Generation</span>
-                <span class="service-tag tag-shimmer">Branding &amp; Identity</span>
-                <span class="service-tag tag-shimmer">Content Marketing</span>
-                <span class="service-tag tag-shimmer">Email &amp; Automation</span>
-                <span class="service-tag tag-shimmer">Conversion Optimisation</span>
+                <span class="service-tag tag-shimmer">Wireframes &amp; Prototypes</span>
+                <span class="service-tag tag-shimmer">Design Systems</span>
+                <span class="service-tag tag-shimmer">Brand Guidelines</span>
+                <span class="service-tag tag-shimmer">Creative Direction</span>
               </div>
             </div>
             <div>
-              <a href="marketing.html" class="btn-accent">
-                Explore Marketing <i class="bi bi-arrow-right"></i>
+              <a href="design.html" class="btn-accent">
+                Explore Design <i class="bi bi-arrow-right" aria-hidden="true"></i>
               </a>
             </div>
           </div>
@@ -150,87 +198,52 @@
   <section class="section section--alt">
     <div class="container">
       <div class="section-header reveal-up">
-        <span class="section-label">How We Work</span>
+        <span class="section-label">Our Process</span>
         <h2 class="section-title">A Proven Six-Step Delivery Process</h2>
-        <p class="section-subtitle">Every engagement follows a clear, collaborative workflow designed to reduce risk, accelerate time to market, and compound long-term results.</p>
+        <p class="section-subtitle">Every engagement follows a clear, collaborative workflow designed to reduce risk, accelerate time to market, and protect quality.</p>
       </div>
 
-      <div class="row g-4">
-        <div class="col-lg-4 col-md-6">
-          <div class="premium-card icon-spin-hover h-100 reveal-up stagger-1">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="icon-box">
-                <i class="bi bi-compass"></i>
-              </div>
-              <span class="fw-bold text-muted">01</span>
-            </div>
-            <h4>Discover</h4>
-            <p class="text-muted mb-0">We audit your existing digital footprint, interview key stakeholders, analyse competitors, and map customer pain points to uncover high-impact opportunities.</p>
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="process-step-num">01</div>
+          <div class="process-step-content">
+            <h3>Discover</h3>
+            <p>We audit your current product, study user workflows, and define concrete project goals and success criteria.</p>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="premium-card icon-spin-hover h-100 reveal-up stagger-2">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="icon-box icon-box--accent">
-                <i class="bi bi-diagram-3"></i>
-              </div>
-              <span class="fw-bold text-muted">02</span>
-            </div>
-            <h4>Strategise</h4>
-            <p class="text-muted mb-0">We define clear milestones, technical architecture, channel selection, and measurable KPIs so your product and marketing roadmaps stay aligned from day one.</p>
+        <div class="process-step">
+          <div class="process-step-num">02</div>
+          <div class="process-step-content">
+            <h3>Strategise</h3>
+            <p>We define technical architecture, information hierarchy, milestones, and deliverables aligned to your roadmap.</p>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="premium-card icon-spin-hover h-100 reveal-up stagger-3">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="icon-box">
-                <i class="bi bi-palette"></i>
-              </div>
-              <span class="fw-bold text-muted">03</span>
-            </div>
-            <h4>Design</h4>
-            <p class="text-muted mb-0">Our designers craft intuitive wireframes, interactive prototypes, brand visuals, and responsive UI systems built for accessibility and effortless user journeys.</p>
+        <div class="process-step">
+          <div class="process-step-num">03</div>
+          <div class="process-step-content">
+            <h3>Design</h3>
+            <p>We craft wireframes, visual systems, and interactive prototypes balanced for brand impact and usability.</p>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="premium-card icon-spin-hover h-100 reveal-up stagger-4">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="icon-box icon-box--accent">
-                <i class="bi bi-terminal"></i>
-              </div>
-              <span class="fw-bold text-muted">04</span>
-            </div>
-            <h4>Develop</h4>
-            <p class="text-muted mb-0">Engineers write clean, modular code and configure tracking, APIs, and campaign assets in iterative sprints backed by rigorous automated and manual QA.</p>
+        <div class="process-step">
+          <div class="process-step-num">04</div>
+          <div class="process-step-content">
+            <h3>Develop</h3>
+            <p>Engineers build clean, modular, responsive software in iterative sprints with staging previews.</p>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="premium-card icon-spin-hover h-100 reveal-up stagger-5">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="icon-box">
-                <i class="bi bi-rocket-takeoff"></i>
-              </div>
-              <span class="fw-bold text-muted">05</span>
-            </div>
-            <h4>Launch</h4>
-            <p class="text-muted mb-0">We manage seamless deployments, domain and analytics verification, speed tuning, and live campaign rollouts to ensure a confident, zero-downtime release.</p>
+        <div class="process-step">
+          <div class="process-step-num">05</div>
+          <div class="process-step-content">
+            <h3>Launch</h3>
+            <p>Following cross-browser QA, accessibility checks, and speed tuning, we ship smoothly to production.</p>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="premium-card icon-spin-hover h-100 reveal-up stagger-6">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="icon-box icon-box--accent">
-                <i class="bi bi-bar-chart-line"></i>
-              </div>
-              <span class="fw-bold text-muted">06</span>
-            </div>
-            <h4>Grow</h4>
-            <p class="text-muted mb-0">Post-launch, we monitor performance telemetry, run A/B experiments, refine ad spend and SEO, and ship continuous enhancements as your business scales.</p>
+        <div class="process-step">
+          <div class="process-step-num">06</div>
+          <div class="process-step-content">
+            <h3>Grow</h3>
+            <p>Post-launch, we support maintenance, UX refinements, and new feature iterations as your business scales.</p>
           </div>
         </div>
       </div>
@@ -242,8 +255,8 @@
     <div class="container">
       <div class="section-header reveal-up">
         <span class="section-label">Why Choose Us</span>
-        <h2 class="section-title">Built Around Outcomes, Not Guesswork</h2>
-        <p class="section-subtitle">Businesses partner with Trivikra Tech because we combine senior engineering discipline with accountable growth marketing.</p>
+        <h2 class="section-title">Built Around Clarity, Craft, and Outcomes</h2>
+        <p class="section-subtitle">Businesses partner with Trivikra Tech because design and engineering move together without silos.</p>
       </div>
 
       <div class="row g-4">
@@ -251,58 +264,53 @@
           <div class="benefit-card h-100 reveal-up stagger-1">
             <div class="benefit-num">01</div>
             <div>
-              <h4>Strategy-Driven Approach</h4>
-              <p class="mb-0">Every line of code and campaign brief starts with commercial objectives, audience research, and clear success metrics.</p>
+              <h3>Unified Design &amp; Code</h3>
+              <p class="mb-0">Designers and engineers collaborate from day one so prototypes translate cleanly into fast, pixel-accurate software.</p>
             </div>
           </div>
         </div>
-
         <div class="col-lg-4 col-md-6">
           <div class="benefit-card h-100 reveal-up stagger-2">
             <div class="benefit-num">02</div>
             <div>
-              <h4>User-Centric Design</h4>
-              <p class="mb-0">We prioritise clarity, speed, and accessibility across every screen so visitors engage effortlessly and convert with confidence.</p>
+              <h3>User-Centric Craft</h3>
+              <p class="mb-0">We prioritise clarity, accessibility, and speed across every viewport so users engage effortlessly and convert with confidence.</p>
             </div>
           </div>
         </div>
-
         <div class="col-lg-4 col-md-6">
           <div class="benefit-card h-100 reveal-up stagger-3">
             <div class="benefit-num">03</div>
             <div>
-              <h4>Scalable Development</h4>
-              <p class="mb-0">Clean architecture, modern frameworks, and resilient cloud foundations ensure your platform handles tomorrow's traffic and features.</p>
+              <h3>Scalable Architecture</h3>
+              <p class="mb-0">Modular codebases, design systems, and clean APIs ensure your platform handles tomorrow's traffic and features.</p>
             </div>
           </div>
         </div>
-
         <div class="col-lg-4 col-md-6">
           <div class="benefit-card h-100 reveal-up stagger-4">
             <div class="benefit-num">04</div>
             <div>
-              <h4>Data-Driven Marketing</h4>
-              <p class="mb-0">Full-funnel attribution, conversion tracking, and disciplined experimentation keep your marketing budget focused on what performs.</p>
+              <h3>Transparent Delivery</h3>
+              <p class="mb-0">You work directly with the specialists building your product, supported by milestone demos and clear communication.</p>
             </div>
           </div>
         </div>
-
         <div class="col-lg-4 col-md-6">
           <div class="benefit-card h-100 reveal-up stagger-5">
             <div class="benefit-num">05</div>
             <div>
-              <h4>Transparent Communication</h4>
-              <p class="mb-0">You work directly with the specialists building your project, supported by weekly sprint updates and clear, jargon-free reporting.</p>
+              <h3>Full IP Ownership</h3>
+              <p class="mb-0">You retain 100% ownership of your source code, Figma design files, brand assets, and deployment infrastructure.</p>
             </div>
           </div>
         </div>
-
         <div class="col-lg-4 col-md-6">
           <div class="benefit-card h-100 reveal-up stagger-6">
             <div class="benefit-num">06</div>
             <div>
-              <h4>Continuous Improvement</h4>
-              <p class="mb-0">Launch is only the starting line—we proactively optimise performance, security, and acquisition channels month after month.</p>
+              <h3>Long-Term Support</h3>
+              <p class="mb-0">Launch is only the starting point—we stay available for updates, performance tuning, and product evolution.</p>
             </div>
           </div>
         </div>
@@ -311,18 +319,18 @@
   </section>
 
   <!-- CTA Section -->
-  <section class="cta-section text-center">
+  <section class="cta-section animated-gradient text-center">
     <div class="container position-relative">
       <div class="reveal-up">
-        <span class="section-label justify-content-center">Let's Collaborate</span>
+        <span class="section-label text-white justify-content-center">Let's Collaborate</span>
         <h2>Ready to Get Started?</h2>
-        <p>Partner with Trivikra Tech to turn ambitious ideas into high-performing digital products and measurable growth campaigns tailored to your business.</p>
+        <p>Partner with Trivikra Tech to turn ambitious ideas into high-performing digital products and cohesive brand experiences.</p>
         <div class="cta-buttons">
-          <a href="contact.html" class="btn-accent">
-            Get a Free Quote <i class="bi bi-arrow-right"></i>
+          <a href="contact.html" class="btn-accent" data-open-quote>
+            Get a Free Quote <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
-          <a href="about.html" class="btn-glass">
-            About Trivikra Tech <i class="bi bi-people"></i>
+          <a href="products.html" class="btn-glass">
+            Explore Products <i class="bi bi-grid" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -335,59 +343,62 @@
   <div class="container">
     <div class="row g-4">
       <div class="col-lg-3 col-md-6">
-        <div class="footer-brand"><a href="index.html" aria-label="Trivikra Tech Home"><img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo"></a></div>
-        <p class="footer-desc">From powerful digital products to performance-driven marketing, we help businesses build, scale and grow in the digital world.</p>
+        <div class="footer-brand">
+          <a href="index.html" aria-label="Trivikra Tech Home">
+            <img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo" width="150" height="44" loading="lazy">
+          </a>
+        </div>
+        <p class="footer-desc">Engineering scalable digital products and human-centred design systems that help ambitious businesses launch, scale, and stand out.</p>
         <div class="footer-social">
-          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
         </div>
       </div>
       <div class="col-lg-2 col-md-6">
         <h5>Development</h5>
         <ul class="footer-links">
-          <li><a href="development.html">Web Development</a></li>
-          <li><a href="development.html">E-commerce</a></li>
-          <li><a href="development.html">Web Applications</a></li>
-          <li><a href="development.html">SaaS Development</a></li>
-          <li><a href="development.html">Mobile Apps</a></li>
-          <li><a href="development.html">UI/UX Design</a></li>
+          <li><a href="development.html#web-development">Web Development</a></li>
+          <li><a href="development.html#software-web-app">Software &amp; Web Apps</a></li>
+          <li><a href="development.html#mobile-application">Mobile Applications</a></li>
+          <li><a href="development.html#ecommerce">E-commerce</a></li>
+          <li><a href="development.html#saas-development">SaaS Development</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-6">
-        <h5>Marketing</h5>
+        <h5>Design</h5>
         <ul class="footer-links">
-          <li><a href="marketing.html">Digital Marketing</a></li>
-          <li><a href="marketing.html">Social Media</a></li>
-          <li><a href="marketing.html">SEO Services</a></li>
-          <li><a href="marketing.html">Google Ads</a></li>
-          <li><a href="marketing.html">Lead Generation</a></li>
-          <li><a href="marketing.html">Branding</a></li>
+          <li><a href="design.html#ui-ux-design">UI/UX &amp; Product Design</a></li>
+          <li><a href="design.html#branding-design">Branding &amp; Creative</a></li>
+          <li><a href="design.html#saas-dashboard-design">SaaS &amp; Dashboard Design</a></li>
+          <li><a href="design.html#design-systems">Design Systems</a></li>
+          <li><a href="design.html#brand-identity">Brand Identity &amp; Logo</a></li>
         </ul>
       </div>
       <div class="col-lg-2 col-md-6">
         <h5>Quick Links</h5>
         <ul class="footer-links">
-          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="blog.html">Blog</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
       <div class="col-lg-3 col-md-6">
         <h5>Contact</h5>
         <ul class="footer-links">
-          <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2"></i>info.sales@trivikratech.com</a></li>
-          <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2"></i>+91 92702 30778</a></li>
+          <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2" aria-hidden="true"></i>info.sales@trivikratech.com</a></li>
+          <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+91 92702 30778</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 Trivikra Tech. All rights reserved.</p>
       <div class="footer-bottom-links">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
+        <a href="contact.html">Start a Project</a>
+        <a href="services.html">Our Services</a>
       </div>
     </div>
   </div>
@@ -395,12 +406,12 @@
 
 <!-- Back to Top -->
 <a href="#" class="back-to-top" aria-label="Back to top">
-  <i class="bi bi-arrow-up"></i>
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
 </a>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/interactions.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/interactions.js" defer></script>
 </body>
 </html>

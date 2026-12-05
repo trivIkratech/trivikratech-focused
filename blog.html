@@ -16,48 +16,46 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <style>
-    .back-to-top{position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--color-primary);color:#fff;font-size:1.2rem;opacity:0;visibility:hidden;transition:all .3s ease;z-index:999;box-shadow:var(--shadow-md)}
-    .back-to-top.visible{opacity:1;visibility:visible}
-    .back-to-top:hover{background:var(--color-secondary);transform:translateY(-3px);color:#fff}
-    .testimonial-slide{display:none}
-    .testimonial-slide.active{display:block}
-    .testimonial-dots{display:flex;justify-content:center;gap:.5rem;margin-top:1.5rem}
-    .testimonial-dot{width:10px;height:10px;border-radius:50%;border:none;background:var(--color-border);cursor:pointer;transition:all .3s}
-    .testimonial-dot.active{background:var(--color-primary);transform:scale(1.2)}
-  </style>
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-tt fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="index.html"><img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo"></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="bi bi-list"></i>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
-            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-              <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2"></i>Development</a></li>
-              <li><a class="dropdown-item" href="marketing.html"><i class="bi bi-graph-up-arrow me-2"></i>Marketing</a></li>
-            </ul>
-          </li>
-          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
-        </ul>
-        <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
-      </div>
-    </div>
-  </nav>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <main>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-tt fixed-top" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/Logo-color.png" alt="Trivikra Tech" class="brand-logo" width="137" height="40">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto me-3 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+              <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                <li><a class="dropdown-item" href="development.html"><i class="bi bi-code-slash me-2" aria-hidden="true"></i>Development</a></li>
+                <li><a class="dropdown-item" href="design.html"><i class="bi bi-palette me-2" aria-hidden="true"></i>Design</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="services.html"><i class="bi bi-grid me-2" aria-hidden="true"></i>All Services</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          </ul>
+          <a href="contact.html" class="btn btn-get-quote">Get a Quote</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
     <!-- Page Hero -->
-    <section class="page-hero hero-has-bg" style="background-image: url('assets/images/Blog-hero.jpg');">
+    <section class="page-hero hero-has-bg" style="background-image: url('assets/images/Blog-hero.webp');">
       <div class="hero-bg-shapes" aria-hidden="true">
         <div class="hero-blob hero-blob-1"></div>
         <div class="hero-blob hero-blob-2"></div>
@@ -86,10 +84,10 @@
             <button type="button" class="blog-filter-btn" data-category="business">Business</button>
             <button type="button" class="blog-filter-btn" data-category="technology">Technology</button>
           </div>
-          <div class="blog-search ms-lg-auto">
+          <search class="blog-search ms-lg-auto">
             <i class="bi bi-search" aria-hidden="true"></i>
             <input type="search" placeholder="Search articles..." aria-label="Search articles">
-          </div>
+          </search>
         </div>
 
         <!-- Blog Grid -->
@@ -239,59 +237,62 @@
     <div class="container">
       <div class="row g-4">
         <div class="col-lg-3 col-md-6">
-          <div class="footer-brand"><a href="index.html" aria-label="Trivikra Tech Home"><img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo"></a></div>
-          <p class="footer-desc">From powerful digital products to performance-driven marketing, we help businesses build, scale and grow in the digital world.</p>
+          <div class="footer-brand">
+            <a href="index.html" aria-label="Trivikra Tech Home">
+              <img src="assets/images/Logo-white.png" alt="Trivikra Tech" class="footer-logo" width="150" height="44" loading="lazy">
+            </a>
+          </div>
+          <p class="footer-desc">Engineering scalable digital products and human-centred design systems that help ambitious businesses launch, scale, and stand out.</p>
           <div class="footer-social">
-            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
-            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
           </div>
         </div>
         <div class="col-lg-2 col-md-6">
           <h5>Development</h5>
           <ul class="footer-links">
-            <li><a href="development.html">Web Development</a></li>
-            <li><a href="development.html">E-commerce</a></li>
-            <li><a href="development.html">Web Applications</a></li>
-            <li><a href="development.html">SaaS Development</a></li>
-            <li><a href="development.html">Mobile Apps</a></li>
-            <li><a href="development.html">UI/UX Design</a></li>
+            <li><a href="development.html#web-development">Web Development</a></li>
+            <li><a href="development.html#software-web-app">Software &amp; Web Apps</a></li>
+            <li><a href="development.html#mobile-application">Mobile Applications</a></li>
+            <li><a href="development.html#ecommerce">E-commerce</a></li>
+            <li><a href="development.html#saas-development">SaaS Development</a></li>
           </ul>
         </div>
         <div class="col-lg-2 col-md-6">
-          <h5>Marketing</h5>
+          <h5>Design</h5>
           <ul class="footer-links">
-            <li><a href="marketing.html">Digital Marketing</a></li>
-            <li><a href="marketing.html">Social Media</a></li>
-            <li><a href="marketing.html">SEO Services</a></li>
-            <li><a href="marketing.html">Google Ads</a></li>
-            <li><a href="marketing.html">Lead Generation</a></li>
-            <li><a href="marketing.html">Branding</a></li>
+            <li><a href="design.html#ui-ux-design">UI/UX &amp; Product Design</a></li>
+            <li><a href="design.html#branding-design">Branding &amp; Creative</a></li>
+            <li><a href="design.html#saas-dashboard-design">SaaS &amp; Dashboard Design</a></li>
+            <li><a href="design.html#design-systems">Design Systems</a></li>
+            <li><a href="design.html#brand-identity">Brand Identity &amp; Logo</a></li>
           </ul>
         </div>
         <div class="col-lg-2 col-md-6">
           <h5>Quick Links</h5>
           <ul class="footer-links">
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.html">Home</a></li>
             <li><a href="services.html">Services</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
         <div class="col-lg-3 col-md-6">
           <h5>Contact</h5>
           <ul class="footer-links">
-            <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2"></i>info.sales@trivikratech.com</a></li>
-            <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2"></i>+91 92702 30778</a></li>
+            <li><a href="mailto:info.sales@trivikratech.com"><i class="bi bi-envelope me-2" aria-hidden="true"></i>info.sales@trivikratech.com</a></li>
+            <li><a href="tel:+919270230778"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+91 92702 30778</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <p>&copy; 2026 Trivikra Tech. All rights reserved.</p>
         <div class="footer-bottom-links">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
+          <a href="contact.html">Start a Project</a>
+          <a href="services.html">Our Services</a>
         </div>
       </div>
     </div>
@@ -299,12 +300,12 @@
 
   <!-- Back to Top -->
   <a href="#" class="back-to-top" aria-label="Back to top">
-    <i class="bi bi-arrow-up"></i>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
   </a>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/interactions.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/interactions.js" defer></script>
 </body>
 </html>
