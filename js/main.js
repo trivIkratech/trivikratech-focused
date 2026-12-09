@@ -43,13 +43,15 @@
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
     const navLinks = navbar.querySelectorAll('.nav-link');
 
+    const servicePages = ['design.html', 'development.html', 'web-app-saas.html', 'mobile-app-development.html'];
+
     navLinks.forEach(function (link) {
       const href = link.getAttribute('href');
       if (href === currentPage || (currentPage === '' && href === 'index.html')) {
         link.classList.add('active');
         link.setAttribute('aria-current', 'page');
       }
-      if ((currentPage === 'development.html' || currentPage === 'design.html') && href === 'services.html') {
+      if (servicePages.indexOf(currentPage) !== -1 && href === 'services.html') {
         link.classList.add('active');
       }
     });
@@ -297,13 +299,10 @@
       '              <label for="popupService" class="form-label">Service Interested In</label>' +
       '              <select class="form-select" id="popupService" name="service">' +
       '                <option value="">Select a Service</option>' +
-      '                <option value="web-development">Web Development</option>' +
-      '                <option value="software-web-app">Software &amp; Web Application</option>' +
-      '                <option value="mobile-application">Mobile Application</option>' +
-      '                <option value="ecommerce">E-commerce</option>' +
-      '                <option value="saas-development">SaaS Development</option>' +
-      '                <option value="ui-ux-product-design">UI/UX &amp; Product Design</option>' +
-      '                <option value="branding-creative-design">Branding &amp; Creative Design</option>' +
+      '                <option value="ui-ux-design">UI/UX Design</option>' +
+      '                <option value="website-design-development">Website Design and Development</option>' +
+      '                <option value="web-app-saas-development">Web App and SaaS Development</option>' +
+      '                <option value="mobile-app-development">Mobile App Development</option>' +
       '                <option value="other">Other</option>' +
       '              </select>' +
       '            </div>' +
