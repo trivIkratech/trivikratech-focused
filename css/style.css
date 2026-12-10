@@ -588,7 +588,20 @@ h4 {
   background: var(--color-primary);
   border-radius: var(--radius-full);
   border: none;
+  flex-shrink: 0;
+  white-space: nowrap;
   transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+@media (min-width: 992px) {
+  .navbar-tt .navbar-brand {
+    flex-shrink: 0;
+  }
+
+  .navbar-tt .navbar-nav {
+    margin-inline: auto;
+    gap: 0.25rem;
+  }
 }
 
 .navbar-tt .btn-get-quote:hover {
