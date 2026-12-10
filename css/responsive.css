@@ -117,6 +117,10 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .ia-branches-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .footer-bottom {
     flex-direction: column;
     text-align: center;
@@ -343,6 +347,23 @@
   /* Team cards */
   .team-card {
     padding: var(--space-md);
+  }
+
+  .ia-diagram {
+    padding: var(--space-md);
+  }
+
+  .ia-branches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .type-scale-row {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .project-nav-item.next {
+    text-align: left;
   }
 }
 
