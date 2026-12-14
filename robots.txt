@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /assets/
 
 Sitemap: https://trivikratech.com/sitemap.xml
 
-# Trivikra Tech - IT Services & Digital Growth Agency
+# Trivikra Tech - Pune, Maharashtra, India

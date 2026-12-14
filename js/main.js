@@ -21,6 +21,7 @@
     initProductFilters();
     initPackageWebsiteToggle();
     initTestimonialSlider();
+    initAnalyticsTracking();
   }
 
   /* ---------- Sticky Navbar ---------- */
@@ -238,6 +239,12 @@
 
       if (typeof onSuccess === 'function') onSuccess();
 
+      trackEvent('form_submit', {
+        event_category: 'lead_generation',
+        form_id: form.id || 'enquiry_form',
+        page_path: window.location.pathname
+      });
+
       setTimeout(function () {
         if (submitBtn) submitBtn.disabled = false;
       }, 800);
@@ -351,6 +358,11 @@
       trigger.addEventListener('click', function (e) {
         if (!bsModal) return;
         e.preventDefault();
+        trackEvent('quote_modal_open', {
+          event_category: 'engagement',
+          trigger_text: (trigger.textContent || '').trim(),
+          page_path: window.location.pathname
+        });
         bsModal.show();
 
         var navCollapse = document.querySelector('.navbar-collapse');
@@ -423,8 +435,9 @@
         var query = this.value.toLowerCase().trim();
 
         blogCards.forEach(function (card) {
-          var title = card.querySelector('h4')?.textContent.toLowerCase() || '';
-          var excerpt = card.querySelector('p')?.textContent.toLowerCase() || '';
+          var heading = card.querySelector('h2, h3, h4');
+          var title = heading ? heading.textContent.toLowerCase() : '';
+          var excerpt = card.querySelector('p') ? card.querySelector('p').textContent.toLowerCase() : '';
           if (title.includes(query) || excerpt.includes(query)) {
             card.style.display = '';
           } else {
@@ -594,5 +607,37 @@
     // Pause on hover
     slider.addEventListener('mouseenter', function () { clearInterval(autoplayTimer); });
     slider.addEventListener('mouseleave', startAutoplay);
+  }
+
+  /* ---------- GA4 / GTM Conversion & Engagement Tracking ---------- */
+  function trackEvent(eventName, params) {
+    if (typeof window === 'undefined') return;
+    var payload = Object.assign({ event: eventName }, params || {});
+    if (Array.isArray(window.dataLayer)) {
+      window.dataLayer.push(payload);
+    }
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', eventName, params || {});
+    }
+  }
+
+  function initAnalyticsTracking() {
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest('a, button');
+      if (!link) return;
+
+      var href = link.getAttribute('href') || '';
+      var label = (link.textContent || '').trim().slice(0, 80);
+
+      if (href.indexOf('tel:') === 0) {
+        trackEvent('phone_click', { event_category: 'contact', link_url: href, page_path: window.location.pathname });
+      } else if (href.indexOf('mailto:') === 0) {
+        trackEvent('email_click', { event_category: 'contact', link_url: href, page_path: window.location.pathname });
+      } else if (href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp.com') !== -1) {
+        trackEvent('whatsapp_click', { event_category: 'contact', link_url: href, page_path: window.location.pathname });
+      } else if (link.classList.contains('btn-primary-custom') || link.classList.contains('btn-accent')) {
+        trackEvent('cta_click', { event_category: 'engagement', link_text: label, link_url: href, page_path: window.location.pathname });
+      }
+    });
   }
 })();

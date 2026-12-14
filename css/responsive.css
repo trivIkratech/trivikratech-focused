@@ -152,6 +152,7 @@
   .hero-section {
     min-height: calc(100vh - 60px);
     min-height: calc(100svh - 60px);
+    min-height: calc(100dvh - 60px);
   }
 
   .hero-content {
@@ -197,6 +198,152 @@
     padding: var(--space-lg);
   }
 
+  .core-service-card {
+    padding: 1.35rem 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .core-service-head {
+    margin-bottom: 0.85rem;
+  }
+
+  .core-service-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .core-service-desc {
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    margin-bottom: 0.85rem;
+  }
+
+  .core-service-tags {
+    gap: 0.35rem;
+    margin-bottom: 1rem;
+  }
+
+  .core-service-tags .service-tag {
+    font-size: 0.72rem;
+    padding: 0.24rem 0.65rem;
+  }
+
+  .core-service-card .d-flex.flex-wrap.align-items-center {
+    flex-direction: column;
+    align-items: stretch !important;
+    gap: 0.65rem !important;
+  }
+
+  .core-service-card .d-flex.flex-wrap.align-items-center .btn-primary-custom {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .core-service-card .d-flex.flex-wrap.align-items-center .btn-link-custom {
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+    padding: 0.65rem 1.25rem;
+    border: 1.5px solid rgba(var(--color-primary-rgb), 0.16);
+    border-radius: var(--radius-full);
+    background: rgba(var(--color-primary-rgb), 0.03);
+  }
+
+  .premium-card,
+  .glass-card,
+  .glass-card-strong,
+  .service-detail-card,
+  .info-card {
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .premium-card a[href^="mailto:"],
+  .premium-card a[href^="tel:"],
+  .premium-card a[href*="wa.me"],
+  .premium-card.d-flex p {
+    display: inline-block;
+    max-width: 100%;
+    font-size: clamp(0.84rem, 3.6vw, 0.95rem);
+    line-height: 1.5;
+  }
+
+  .featured-case-study-card {
+    padding: 1.15rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .featured-case-study-card .browser-mockup-screen {
+    max-height: 215px;
+    overflow: hidden;
+  }
+
+  .featured-case-study-card .browser-mockup-screen > img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  .featured-case-study-card .rj-ui-shell {
+    min-height: 0;
+    font-size: 0.66rem;
+  }
+
+  .featured-case-study-card .rj-ui-sidebar {
+    padding: 0.45rem 0.55rem;
+    gap: 0.2rem;
+  }
+
+  .featured-case-study-card .rj-ui-brand {
+    font-size: 0.72rem;
+    padding-bottom: 0.25rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .featured-case-study-card .rj-ui-nav-item {
+    padding: 0.2rem 0.45rem;
+    font-size: 0.62rem;
+  }
+
+  .featured-case-study-card .rj-ui-main {
+    padding: 0.55rem;
+    gap: 0.4rem;
+  }
+
+  .featured-case-study-card .rj-ui-title {
+    font-size: 0.78rem;
+  }
+
+  .featured-case-study-card .rj-ui-card {
+    padding: 0.35rem 0.45rem;
+  }
+
+  .project-browser-preview {
+    height: 165px;
+    padding: 0.75rem 0.75rem 0;
+  }
+
+  .flow-track {
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .whatsapp-float {
+    bottom: 1rem;
+    right: 1rem;
+    width: 52px;
+    height: 52px;
+    font-size: 1.5rem;
+  }
+
+  .back-to-top {
+    bottom: 4.85rem;
+    right: calc(1rem + 4px);
+    width: 44px;
+    height: 44px;
+  }
+
   .design-subbranch-grid,
   .about-highlights {
     grid-template-columns: 1fr;
@@ -231,10 +378,18 @@
   }
 
   .process-step {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 1rem;
-    padding: 1.25rem;
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 0.85rem;
+    row-gap: 0.55rem;
+    padding: 1.15rem 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .process-step::before {
+    left: 1.25rem;
+    right: 1.25rem;
   }
 
   .process-step:not(:nth-child(3n))::after,
@@ -254,7 +409,20 @@
   }
 
   .process-step-content {
-    padding: 0;
+    display: contents;
+  }
+
+  .process-step-content h3 {
+    margin-bottom: 0;
+    font-size: 1.15rem;
+    line-height: 1.3;
+  }
+
+  .process-step-content p {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
   }
 
   .project-card-img {
@@ -285,6 +453,7 @@
 
   .footer {
     text-align: center;
+    padding-top: 2.75rem;
   }
 
   .navbar-tt .navbar-brand .brand-logo {
@@ -296,16 +465,68 @@
   }
 
   .footer-desc {
-    max-width: 100%;
-    margin: 0 auto var(--space-md);
+    max-width: 340px;
+    margin: 0 auto 0.75rem;
   }
 
   .footer-social {
     justify-content: center;
   }
 
-  .footer-bottom {
+  .footer .row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1rem;
+    --bs-gutter-x: 0;
+    --bs-gutter-y: 0;
+    margin-inline: 0;
+  }
+
+  .footer .row > div {
+    width: auto;
+    max-width: none;
+    padding-inline: 0;
+    text-align: left;
+  }
+
+  .footer .row > div:first-child {
+    grid-column: 1 / -1;
     text-align: center;
+  }
+
+  .footer .row > div:nth-child(5) a,
+  .footer .row > div:nth-child(5) .footer-location {
+    font-size: clamp(0.74rem, 3.2vw, 0.82rem);
+    gap: 0.35rem;
+  }
+
+  .footer .row > div:nth-child(5) i {
+    margin-right: 0 !important;
+  }
+
+  .footer h2,
+  .footer h5,
+  .footer .footer-heading {
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .footer-links li {
+    margin-bottom: 0.4rem;
+  }
+
+  .footer-links a,
+  .footer-location {
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-bottom {
+    margin-top: 1.75rem;
+    padding: 1.15rem 0 4.5rem;
+    text-align: center;
+    justify-content: center;
   }
 
   .footer-bottom-links {
@@ -329,7 +550,8 @@
 
   .blog-filter-btn {
     font-size: var(--fs-xs);
-    padding: 0.4rem 1rem;
+    padding: 0.55rem 1.05rem;
+    min-height: 44px;
   }
 
   /* Contact form spacing */
@@ -339,9 +561,14 @@
     font-size: var(--fs-small);
   }
 
+  .contact-form .form-select {
+    padding-right: 2.35rem;
+    background-position: right 0.8rem center;
+  }
+
   /* Package cards */
   .package-card {
-    padding: var(--space-lg);
+    padding: 1.25rem;
   }
 
   /* Team cards */
@@ -393,6 +620,12 @@
   .blog-card-body {
     padding: var(--space-sm);
   }
+
+  .icon-box {
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+  }
 }
 
 /* ---------- Very Small Mobile (360px and below) ---------- */
@@ -432,6 +665,8 @@
   .navbar-tt,
   .hero-bg-shapes,
   .scroll-indicator,
+  .whatsapp-float,
+  .back-to-top,
   .cta-section,
   .footer {
     display: none !important;
